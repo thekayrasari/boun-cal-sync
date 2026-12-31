@@ -9,922 +9,8 @@ X-WR-TIMEZONE:Europe/Istanbul
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:boun-academic-8860@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250130
-DTEND;VALUE=DATE:20250201
-SUMMARY:Uluslararası misafir öğrenci ve uluslararası değişim öğrenc
- ilerinin Üniversiteye çevrimiçi kayıtları
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/uluslararasi-misafir-ogrenci-ve-uluslararasi-/886
- 0\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/uluslararasi-
- misafir-ogrenci-ve-uluslararasi-/8860
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8861@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250130
-DTEND;VALUE=DATE:20250131
-SUMMARY:Lisansüstü programlara asıl listeden kabul alan öğrencilerin 
- Üniversiteye kayıt günü
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/lisansustu-programlara-asil-listeden-kabul-al/886
- 1\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/lisansustu-pr
- ogramlara-asil-listeden-kabul-al/8861
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8865@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250131
-DTEND;VALUE=DATE:20250201
-SUMMARY:Lisansüstü programlara yedek listeden kabul edilen öğrencilerin
-  Üniversiteye kayıt günü
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/lisansustu-programlara-yedek-listeden-kabul-e/886
- 5\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/lisansustu-pr
- ogramlara-yedek-listeden-kabul-e/8865
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8867@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250131
-DTEND;VALUE=DATE:20250201
-SUMMARY:Kayıt ödeme sisteminin açılışı (10:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/kayit-odeme-sisteminin-acilisi-1000/8867\n\nOtoma
- tik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kayit-odeme-s
- isteminin-acilisi-1000/8867
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8873@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250205
-DTEND;VALUE=DATE:20250206
-SUMMARY:Akademik kayıt danışmanı ile görüşme günü
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/akademik-kayit-danismani-ile-gorusme-gunu/8873\n\
- nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
- t-danismani-ile-gorusme-gunu/8873
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8874@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250206
-DTEND;VALUE=DATE:20250207
-SUMMARY:Ders onay (consent) sisteminin öğrenciye kapanışı (14:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/ders-onay-consent-sisteminin-ogrenciye-kapani/887
- 4\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onay-con
- sent-sisteminin-ogrenciye-kapani/8874
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8875@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250206
-DTEND;VALUE=DATE:20250207
-SUMMARY:Ders onay (consent) sisteminin öğretim elemanına kapanışı (21
- :00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/ders-onay-consent-sisteminin-ogretim-elemanin/887
- 5\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onay-con
- sent-sisteminin-ogretim-elemanin/8875
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8876@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250206
-DTEND;VALUE=DATE:20250207
-SUMMARY:Akademik kayıt sisteminin öğrenci erişimine kapanışı (23:59)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/akademik-kayit-sisteminin-ogrenci-erisimine-k/887
- 6\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
- t-sisteminin-ogrenci-erisimine-k/8876
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8877@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250207
-DTEND;VALUE=DATE:20250208
-SUMMARY:Akademik kayıt sisteminin danışman erişimine kapanışı (23:59
- )
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/akademik-kayit-sisteminin-danisman-erisimine-/887
- 7\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
- t-sisteminin-danisman-erisimine-/8877
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8878@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250208
-DTEND;VALUE=DATE:20250209
-SUMMARY:Programı danışman tarafından reddedilen öğrenciler ve danış
- manlar için akademik kayıt sisteminin açılışı (10:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/programi-danisman-tarafindan-reddedilen-ogren/887
- 8\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/programi-dani
- sman-tarafindan-reddedilen-ogren/8878
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8880@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250210
-DTEND;VALUE=DATE:20250211
-SUMMARY:Programı reddedilen öğrenciler için ders onayı (consent) siste
- minin öğrenciye kapanışı (14:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/programi-reddedilen-ogrenciler-icin-ders-onay/888
- 0\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/programi-redd
- edilen-ogrenciler-icin-ders-onay/8880
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8881@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250210
-DTEND;VALUE=DATE:20250211
-SUMMARY:Programı reddedilen öğrenciler için ders onayı (consent) siste
- minin öğretim elemanına kapanışı (21:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/programi-reddedilen-ogrenciler-icin-ders-onay/888
- 1\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/programi-redd
- edilen-ogrenciler-icin-ders-onay/8881
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8882@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250210
-DTEND;VALUE=DATE:20250211
-SUMMARY:Programı reddedilen öğrenciler için akademik kayıt sisteminin 
- öğrenci erişimine kapanışı (23:59)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/programi-reddedilen-ogrenciler-icin-akademik-/888
- 2\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/programi-redd
- edilen-ogrenciler-icin-akademik-/8882
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8883@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250211
-DTEND;VALUE=DATE:20250212
-SUMMARY:Programı reddedilen öğrenciler için akademik kayıt sisteminin 
- danışman erişimine kapanışı (23:59)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/programi-reddedilen-ogrenciler-icin-akademik-/888
- 3\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/programi-redd
- edilen-ogrenciler-icin-akademik-/8883
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8887@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250219
-DTEND;VALUE=DATE:20250220
-SUMMARY:Ders onayı (consent) sisteminin öğrenciye kapanışı (14:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/ders-onayi-consent-sisteminin-ogrenciye-kapan/888
- 7\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
- nsent-sisteminin-ogrenciye-kapan/8887
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8897@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250414
-DTEND;VALUE=DATE:20250415
-SUMMARY:Dersten çekilme için akademik kayıt sisteminin açılışı (10:
- 00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/dersten-cekilme-icin-akademik-kayit-sistemini/889
- 7\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/dersten-cekil
- me-icin-akademik-kayit-sistemini/8897
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8900@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250414
-DTEND;VALUE=DATE:20250415
-SUMMARY:Yaz Öğretimi ön kayıt ödeme sisteminin açılışı (10:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yaz-ogretimi-on-kayit-odeme-sisteminin-acilis/890
- 0\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
- on-kayit-odeme-sisteminin-acilis/8900
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8902@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250415
-DTEND;VALUE=DATE:20250416
-SUMMARY:Akademik kayıt danışmanı ile görüşme günü
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/akademik-kayit-danismani-ile-gorusme-gunu/8902\n\
- nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
- t-danismani-ile-gorusme-gunu/8902
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8904@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250417
-DTEND;VALUE=DATE:20250418
-SUMMARY:Dersten çekilme için akademik kayıt sisteminin öğrenci erişim
- ine kapanışı (23:59)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/dersten-cekilme-icin-akademik-kayit-sistemini/890
- 4\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/dersten-cekil
- me-icin-akademik-kayit-sistemini/8904
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8905@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250418
-DTEND;VALUE=DATE:20250419
-SUMMARY:Dersten çekilme için akademik kayıt sisteminin danışman erişi
- mine kapanışı (23:59)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/dersten-cekilme-icin-akademik-kayit-sistemini/890
- 5\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/dersten-cekil
- me-icin-akademik-kayit-sistemini/8905
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8912@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250507
-DTEND;VALUE=DATE:20250510
-SUMMARY:Yaz Öğretimi ön kayıtları
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yaz-ogretimi-on-kayitlari/8912\n\nOtomatik Senkro
- nize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
- on-kayitlari/8912
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8913@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250509
-DTEND;VALUE=DATE:20250510
-SUMMARY:Yarıyıl izni başvurusu için son gün
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yariyil-izni-basvurusu-icin-son-gun/8913\n\nOtoma
- tik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yariyil-izni-
- basvurusu-icin-son-gun/8913
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8915@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250509
-DTEND;VALUE=DATE:20250510
-SUMMARY:Yaz Öğretimi ön kayıt ödeme sisteminin kapanışı (16:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yaz-ogretimi-on-kayit-odeme-sisteminin-kapani/891
- 5\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
- on-kayit-odeme-sisteminin-kapani/8915
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8931@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250610
-DTEND;VALUE=DATE:20250611
-SUMMARY:Yaz Öğretimi kayıt ödeme sisteminin açılışı (10:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yaz-ogretimi-kayit-odeme-sisteminin-acilisi-1/893
- 1\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
- kayit-odeme-sisteminin-acilisi-1/8931
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8939@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250619
-DTEND;VALUE=DATE:20250620
-SUMMARY:Yaz Öğretimi kesin kayıtları ve II. Öğretim Yüksek Lisans Pr
- ogramlarının Yaz Dönemi kayıtları için akademik kayıt sisteminin a
- çılışı (10:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yaz-ogretimi-kesin-kayitlari-ve-ii-ogretim-yu/893
- 9\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
- kesin-kayitlari-ve-ii-ogretim-yu/8939
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8940@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250619
-DTEND;VALUE=DATE:20250621
-SUMMARY:Yaz Öğretimi kesin kayıtları ve II. Öğretim Yüksek Lisans Pr
- ogramlarının Yaz Dönemi kayıtları
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yaz-ogretimi-kesin-kayitlari-ve-ii-ogretim-yu/894
- 0\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
- kesin-kayitlari-ve-ii-ogretim-yu/8940
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8941@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250620
-DTEND;VALUE=DATE:20250621
-SUMMARY:Kayıt ödeme sisteminin kapanışı (16:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/kayit-odeme-sisteminin-kapanisi-1600/8941\n\nOtom
- atik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kayit-odeme-s
- isteminin-kapanisi-1600/8941
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8942@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250620
-DTEND;VALUE=DATE:20250621
-SUMMARY:Ders onayı (consent) sisteminin öğrenciye kapanışı (20:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/ders-onayi-consent-sisteminin-ogrenciye-kapan/894
- 2\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
- nsent-sisteminin-ogrenciye-kapan/8942
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8943@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250620
-DTEND;VALUE=DATE:20250621
-SUMMARY:Ders onayı (consent) sisteminin öğretim elemanına kapanışı (
- 22:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/ders-onayi-consent-sisteminin-ogretim-elemani/894
- 3\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
- nsent-sisteminin-ogretim-elemani/8943
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8945@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250620
-DTEND;VALUE=DATE:20250621
-SUMMARY:Yaz Öğretimi kesin kayıtları ve II. Öğretim Yüksek Lisans Pr
- ogramlarının Yaz Dönemi kayıtları için akademik kayıt sisteminin ö
- ğrenci erişimine kapanışı (23:59)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yaz-ogretimi-kesin-kayitlari-ve-ii-ogretim-yu/894
- 5\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
- kesin-kayitlari-ve-ii-ogretim-yu/8945
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8948@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250623
-DTEND;VALUE=DATE:20250624
-SUMMARY:Yaz Öğretimi kesin kayıtları ve II. Öğretim Yüksek Lisans Pr
- ogramlarının Yaz Dönemi kayıtları için akademik kayıt sisteminin da
- nışmanların erişimine kapanışı (12:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yaz-ogretimi-kesin-kayitlari-ve-ii-ogretim-yu/894
- 8\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
- kesin-kayitlari-ve-ii-ogretim-yu/8948
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8954@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250630
-DTEND;VALUE=DATE:20250701
-SUMMARY:Yaz öğretimi ve II. Öğretim Yüksek Lisans Programlarının Yaz
-  Dönemi ders ekleme/bırakma dönemi için ödeme sisteminin açılışı
-  (10:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yaz-ogretimi-ve-ii-ogretim-yuksek-lisans-prog/895
- 4\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
- ve-ii-ogretim-yuksek-lisans-prog/8954
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8957@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250703
-DTEND;VALUE=DATE:20250705
-SUMMARY:Yaz Öğretimi ve II. Öğretim Yüksek Lisans Programlarının Yaz
-  Dönemi ders ekleme/bırakma dönemi
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yaz-ogretimi-ve-ii-ogretim-yuksek-lisans-prog/895
- 7\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
- ve-ii-ogretim-yuksek-lisans-prog/8957
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8958@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250704
-DTEND;VALUE=DATE:20250705
-SUMMARY:Ders onayı (consent) sisteminin öğrenciye kapanışı (20:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/ders-onayi-consent-sisteminin-ogrenciye-kapan/895
- 8\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
- nsent-sisteminin-ogrenciye-kapan/8958
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8959@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250704
-DTEND;VALUE=DATE:20250705
-SUMMARY:Kayıt ödeme sisteminin kapanışı (16:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/kayit-odeme-sisteminin-kapanisi-1600/8959\n\nOtom
- atik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kayit-odeme-s
- isteminin-kapanisi-1600/8959
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8960@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250704
-DTEND;VALUE=DATE:20250705
-SUMMARY:Ders onayı (consent) sisteminin öğretim elemanına kapanışı (
- 22:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/ders-onayi-consent-sisteminin-ogretim-elemani/896
- 0\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
- nsent-sisteminin-ogretim-elemani/8960
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8961@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250704
-DTEND;VALUE=DATE:20250705
-SUMMARY:Yaz Öğretimi ve II. Öğretim Yüksek Lisans Programlarının Yaz
-  Dönemi ders ekleme/bırakma dönemi için akademik kayıt sisteminin ö
- ğrenci erişimine kapanışı (23:59)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yaz-ogretimi-ve-ii-ogretim-yuksek-lisans-prog/896
- 1\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
- ve-ii-ogretim-yuksek-lisans-prog/8961
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8963@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250707
-DTEND;VALUE=DATE:20250708
-SUMMARY:Yaz Öğretimi ve II. Öğretim Yüksek Lisans Programlarının Yaz
-  Dönemi ders ekleme/bırakma dönemi için akademik kayıt sisteminin dan
- ışman erişimine kapanışı (23:59)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yaz-ogretimi-ve-ii-ogretim-yuksek-lisans-prog/896
- 3\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
- ve-ii-ogretim-yuksek-lisans-prog/8963
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8973@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250731
-DTEND;VALUE=DATE:20250802
-SUMMARY:Yaz Dönemi ve II. Öğretim Yüksek Lisans Programlarının Yaz D
- önemi dersten çekilme dönemi
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yaz-donemi-ve-ii-ogretim-yuksek-lisans-progra/897
- 3\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-donemi-ve
- -ii-ogretim-yuksek-lisans-progra/8973
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8974@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250731
-DTEND;VALUE=DATE:20250801
-SUMMARY:Yaz Öğretimi ve II. Öğretim Yüksek Lisans Programlarının Yaz
-  Dönemi dersten çekilme dönemi için akademik kayıt sisteminin öğren
- ci erişimine açılışı (10:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yaz-ogretimi-ve-ii-ogretim-yuksek-lisans-prog/897
- 4\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
- ve-ii-ogretim-yuksek-lisans-prog/8974
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8984@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250801
-DTEND;VALUE=DATE:20250802
-SUMMARY:Yaz Öğretimi ve II. Öğretim Yüksek Lisans Programlarının Yaz
-  Dönemi dersten çekilme dönemi için akademik kayıt sisteminin öğren
- ci erişimine kapanışı (19:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yaz-ogretimi-ve-ii-ogretim-yuksek-lisans-prog/898
- 4\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
- ve-ii-ogretim-yuksek-lisans-prog/8984
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8985@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250801
-DTEND;VALUE=DATE:20250802
-SUMMARY:II. Öğretim Yüksek Lisans Programlarının Yaz Dönemi dersten 
- çekilme dönemi için akademik kayıt sisteminin danışman erişimine ka
- panışı (23:59)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/ii-ogretim-yuksek-lisans-programlarinin-yaz-d/898
- 5\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ii-ogretim-yu
- ksek-lisans-programlarinin-yaz-d/8985
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8999@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250821
-DTEND;VALUE=DATE:20250823
-SUMMARY:Uluslararası Misafir öğrenci ve Uluslararası Değişim öğrenc
- ilerinin Üniversiteye çevrimiçi kayıtları
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/uluslararasi-misafir-ogrenci-ve-uluslararasi-/899
- 9\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/uluslararasi-
- misafir-ogrenci-ve-uluslararasi-/8999
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9012@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250909
-DTEND;VALUE=DATE:20250910
-SUMMARY:Kayıt ödeme sistemi açılışı (10:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/kayit-odeme-sistemi-acilisi-1000/9012\n\nOtomatik
-  Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kayit-odeme-s
- istemi-acilisi-1000/9012
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9017@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250916
-DTEND;VALUE=DATE:20250917
-SUMMARY:Akademik kayıt sisteminin açılışı (10:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/akademik-kayit-sisteminin-acilisi-1000/9017\n\nOt
- omatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
- t-sisteminin-acilisi-1000/9017
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9018@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250917
-DTEND;VALUE=DATE:20250918
-SUMMARY:Akademik kayıt danışmanı ile görüşme günü
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/akademik-kayit-danismani-ile-gorusme-gunu/9018\n\
- nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
- t-danismani-ile-gorusme-gunu/9018
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9019@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250918
-DTEND;VALUE=DATE:20250919
-SUMMARY:Ders onay (consent) sisteminin öğrenciye kapanışı (14:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/ders-onay-consent-sisteminin-ogrenciye-kapani/901
- 9\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onay-con
- sent-sisteminin-ogrenciye-kapani/9019
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9020@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250918
-DTEND;VALUE=DATE:20250919
-SUMMARY:Ders onay (consent) sisteminin öğretim elemanına kapanışı (21
- :00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/ders-onay-consent-sisteminin-ogretim-elemanin/902
- 0\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onay-con
- sent-sisteminin-ogretim-elemanin/9020
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9021@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250918
-DTEND;VALUE=DATE:20250919
-SUMMARY:Akademik kayıt sisteminin öğrenci erişimine kapanışı (23:59)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/akademik-kayit-sisteminin-ogrenci-erisimine-k/902
- 1\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
- t-sisteminin-ogrenci-erisimine-k/9021
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9030@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250929
-DTEND;VALUE=DATE:20251002
-SUMMARY:Ders ekleme/bırakma dönemi
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/ders-eklemebirakma-donemi/9030\n\nOtomatik Senkro
- nize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-eklemebi
- rakma-donemi/9030
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9031@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250929
-DTEND;VALUE=DATE:20250930
-SUMMARY:Ders ekleme/bırakma dönemi için akademik kayıt sisteminin açı
- lışı (10:00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/ders-eklemebirakma-donemi-icin-akademik-kayit/903
- 1\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-eklemebi
- rakma-donemi-icin-akademik-kayit/9031
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9036@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20251001
-DTEND;VALUE=DATE:20251002
-SUMMARY:Ders ekleme/bırakma dönemi için akademik kayıt sisteminin öğr
- enci erişimine kapanışı (23.59)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/ders-eklemebirakma-donemi-icin-akademik-kayit/903
- 6\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-eklemebi
- rakma-donemi-icin-akademik-kayit/9036
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9037@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20251002
-DTEND;VALUE=DATE:20251003
-SUMMARY:Ders ekleme/bırakma dönemi için akademik kayıt sisteminin danı
- şman erişimine kapanışı (23:59)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/ders-eklemebirakma-donemi-icin-akademik-kayit/903
- 7\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-eklemebi
- rakma-donemi-icin-akademik-kayit/9037
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9048@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20251117
-DTEND;VALUE=DATE:20251118
-SUMMARY:Dersten çekilme için akademik kayıt sisteminin açılışı (10:
- 00)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/dersten-cekilme-icin-akademik-kayit-sistemini/904
- 8\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/dersten-cekil
- me-icin-akademik-kayit-sistemini/9048
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9049@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20251118
-DTEND;VALUE=DATE:20251119
-SUMMARY:Akademik Kayıt Danışmanı ile görüşme günü
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/akademik-kayit-danismani-ile-gorusme-gunu/9049\n\
- nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
- t-danismani-ile-gorusme-gunu/9049
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9052@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20251120
-DTEND;VALUE=DATE:20251121
-SUMMARY:Dersten çekilme için akademik kayıt sisteminin öğrenci erişim
- ine kapanışı (23:59)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/dersten-cekilme-icin-akademik-kayit-sistemini/905
- 2\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/dersten-cekil
- me-icin-akademik-kayit-sistemini/9052
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9053@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20251121
-DTEND;VALUE=DATE:20251122
-SUMMARY:Dersten çekilme için akademik kayıt sisteminin danışman erişi
- mine kapanışı (23:59)
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/dersten-cekilme-icin-akademik-kayit-sistemini/905
- 3\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/dersten-cekil
- me-icin-akademik-kayit-sistemini/9053
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9056@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20251212
-DTEND;VALUE=DATE:20251213
-SUMMARY:Yarıyıl izni başvurusu için son gün
-DESCRIPTION:Kategori: Kayıt\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yariyil-izni-basvurusu-icin-son-gun/9056\n\nOtoma
- tik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:Kayıt
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yariyil-izni-
- basvurusu-icin-son-gun/9056
-END:VEVENT
-BEGIN:VEVENT
 UID:boun-academic-9092@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260129
 DTEND;VALUE=DATE:20260131
 SUMMARY:Uluslararası misafir öğrenci ve uluslararası değişim öğrenc
@@ -940,7 +26,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/uluslararasi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9094@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260129
 DTEND;VALUE=DATE:20260130
 SUMMARY:Lisansüstü programlara asıl listeden kabul alan öğrencilerin 
@@ -956,7 +42,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/lisansustu-pr
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9097@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260130
 DTEND;VALUE=DATE:20260131
 SUMMARY:Lisansüstü programlara yedek listeden kabul edilen öğrencilerin
@@ -972,7 +58,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/lisansustu-pr
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9099@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260130
 DTEND;VALUE=DATE:20260131
 SUMMARY:Kayıt ödeme sisteminin açılışı (10:00)
@@ -987,7 +73,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kayit-odeme-s
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9106@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260205
 DTEND;VALUE=DATE:20260206
 SUMMARY:Ders onay (consent) sisteminin öğrenciye kapanışı (14:00)
@@ -1002,7 +88,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onay-con
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9107@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260205
 DTEND;VALUE=DATE:20260206
 SUMMARY:Ders onay (consent) sisteminin öğretim elemanına kapanışı (21
@@ -1018,7 +104,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onay-con
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9108@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260205
 DTEND;VALUE=DATE:20260206
 SUMMARY:Akademik kayıt sisteminin öğrenci erişimine kapanışı (23:59)
@@ -1033,7 +119,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9109@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260206
 DTEND;VALUE=DATE:20260207
 SUMMARY:Akademik kayıt sisteminin danışman erişimine kapanışı (23:59
@@ -1049,7 +135,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9112@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260216
 DTEND;VALUE=DATE:20260217
 SUMMARY:Ders ekleme/bırakma dönemi için akademik kayıt sisteminin açı
@@ -1065,7 +151,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-eklemebi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9113@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260218
 DTEND;VALUE=DATE:20260219
 SUMMARY:Kayıt ödeme sisteminin kapanışı (17:00)
@@ -1080,7 +166,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kayit-odeme-s
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9124@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20260414
 SUMMARY:Dersten çekilme için akademik kayıt sisteminin açılışı (10:
@@ -1096,7 +182,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/dersten-cekil
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9126@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20260414
 SUMMARY:Yaz Öğretimi ön kayıt ödeme sisteminin açılışı (10:00)
@@ -1111,7 +197,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9128@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260414
 DTEND;VALUE=DATE:20260415
 SUMMARY:Akademik kayıt danışmanı ile görüşme günü
@@ -1126,7 +212,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9130@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260416
 DTEND;VALUE=DATE:20260417
 SUMMARY:Dersten çekilme için akademik kayıt sisteminin öğrenci erişim
@@ -1142,7 +228,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/dersten-cekil
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9131@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:Dersten çekilme için akademik kayıt sisteminin danışman erişi
@@ -1158,7 +244,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/dersten-cekil
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9138@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260506
 DTEND;VALUE=DATE:20260509
 SUMMARY:Yaz Öğretimi ön kayıtları
@@ -1173,7 +259,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9139@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260506
 DTEND;VALUE=DATE:20260507
 SUMMARY:Yaz Öğretimi kayıtları için akademik kayıt sisteminin öğren
@@ -1189,7 +275,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9142@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:Yaz Öğretimi ön kayıt ödeme sisteminin kapanışı (16:00)
@@ -1204,7 +290,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9143@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:Ders onayı (consent) sisteminin öğrenciye kapanışı (16:00)
@@ -1219,7 +305,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9144@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:Kayıt sisteminin öğrenci erişimine kapanışı (19:00)
@@ -1234,7 +320,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kayit-sistemi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9145@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:Ders onayı (consent) sisteminin öğretim elemanına kapanışı (
@@ -1250,7 +336,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9160@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260611
 DTEND;VALUE=DATE:20260612
 SUMMARY:Yaz Öğretimi ve II. Öğretim Yüksek Lisans Programları Yaz Dö
@@ -1266,7 +352,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9168@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260623
 SUMMARY:Yaz Öğretimi kesin kayıtları ve II. Öğretim Yüksek Lisans Pr
@@ -1282,7 +368,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9169@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:Yaz Öğretimi kesin kayıtları ve II. Öğretim Yüksek Lisans Pr
@@ -1299,7 +385,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9171@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
 SUMMARY:Kayıt ödeme sisteminin kapanışı (16:00)
@@ -1314,7 +400,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kayit-odeme-s
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9172@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
 SUMMARY:Ders onayı (consent) sisteminin öğrenciye kapanışı (20:00)
@@ -1329,7 +415,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9173@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
 SUMMARY:Ders onayı (consent) sisteminin öğretim elemanına kapanışı (
@@ -1345,7 +431,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9174@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
 SUMMARY:Yaz Öğretimi kesin kayıtları ve II. Öğretim Yüksek Lisans Pr
@@ -1362,7 +448,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9177@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260623
 DTEND;VALUE=DATE:20260624
 SUMMARY:Yaz Öğretimi kesin kayıtları ve II. Öğretim Yüksek Lisans Pr
@@ -1379,7 +465,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9183@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260630
 DTEND;VALUE=DATE:20260701
 SUMMARY:Yaz öğretimi ve II. Öğretim Yüksek Lisans Programlarının Yaz
@@ -1396,7 +482,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9186@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260703
 SUMMARY:Yaz Öğretimi ve II. Öğretim Yüksek Lisans Programlarının Yaz
@@ -1412,7 +498,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9187@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:Kayıt ödeme sisteminin kapanışı (16:00)
@@ -1427,7 +513,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kayit-odeme-s
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9188@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:Ders onayı (consent) sisteminin öğrenciye kapanışı (20:00)
@@ -1442,7 +528,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9189@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:Ders onayı (consent) sisteminin öğretim elemanına kapanışı (
@@ -1458,7 +544,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9190@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:Yaz Öğretimi ve II. Öğretim Yüksek Lisans Programlarının Yaz
@@ -1475,7 +561,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9191@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:Yaz Öğretimi ve II. Öğretim Yüksek Lisans Programlarının Yaz
@@ -1492,7 +578,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9192@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:Lisansüstü programların 2026 Güz yarıyılına kabul kararları
@@ -1508,7 +594,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/lisansustu-pr
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9202@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260730
 DTEND;VALUE=DATE:20260801
 SUMMARY:Yaz Dönemi ve II. Öğretim Yüksek Lisans Programlarının Yaz D
@@ -1524,7 +610,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-donemi-ve
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9203@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260730
 DTEND;VALUE=DATE:20260731
 SUMMARY:Yaz Öğretimi ve II. Öğretim Yüksek Lisans Programlarının Yaz
@@ -1541,7 +627,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9206@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:II. Öğretim Yüksek Lisans Programlarının Yaz Dönemi dersten 
@@ -1558,7 +644,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ii-ogretim-yu
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9207@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:Yaz Öğretimi ve II. Öğretim Yüksek Lisans Programlarının Yaz
@@ -1575,7 +661,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9211@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
 SUMMARY:Asıl listeden kurum dışı yatay geçiş ile kabul edilen öğren
@@ -1591,7 +677,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/asil-listeden
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9212@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
 SUMMARY:Asıl listeden ÇAP ve yan dal kabulü alan öğrencilerin ilgili p
@@ -1608,7 +694,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/asil-listeden
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9227@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260820
 DTEND;VALUE=DATE:20260822
 SUMMARY:Uluslararası Misafir öğrenci ve Uluslararası Değişim öğrenc
@@ -1624,7 +710,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/uluslararasi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9235@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260904
 SUMMARY:Lisansüstü programlara asıl listeden kabul edilen öğrencilerin
@@ -1640,7 +726,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/lisansustu-pr
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12998@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:Kayıt ödeme sisteminin açılışı (10:00)
@@ -1655,7 +741,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kayit-odeme-s
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13009@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:Akademik kayıt sisteminin açılışı (10:00)
@@ -1670,7 +756,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13013@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:Ders onay (consent) sisteminin öğrenciye kapanışı (14:00)
@@ -1685,7 +771,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onay-con
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13015@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:Ders onay (consent) sisteminin öğretim elemanına kapanışı (21
@@ -1701,7 +787,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onay-con
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13017@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:Akademik kayıt sisteminin öğrenci erişimine kapanışı (23:59)
@@ -1716,7 +802,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13033@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260928
 DTEND;VALUE=DATE:20261001
 SUMMARY:Ders ekleme/bırakma dönemi
@@ -1731,7 +817,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-eklemebi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13035@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260928
 DTEND;VALUE=DATE:20260929
 SUMMARY:Ders ekleme/bırakma dönemi için akademik kayıt sisteminin açı
@@ -1747,7 +833,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-eklemebi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13045@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Ders ekleme/bırakma dönemi için akademik kayıt sisteminin öğr
@@ -1763,7 +849,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-eklemebi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13047@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:Ders ekleme/bırakma dönemi için akademik kayıt sisteminin danı
@@ -1779,7 +865,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-eklemebi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13077@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Dersten çekilme için akademik kayıt sisteminin açılışı (10:
@@ -1795,7 +881,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/dersten-cekil
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13081@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Dersten çekilme için akademik kayıt sisteminin öğrenci erişim
@@ -1811,7 +897,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/dersten-cekil
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13088@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Dersten çekilme için akademik kayıt sisteminin danışman erişi
@@ -1827,7 +913,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/dersten-cekil
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13169@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Kayıt ödeme sisteminin açılışı (10:00)
@@ -1842,7 +928,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kayit-odeme-s
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13171@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Asıl listeden lisansüstü programlara kabul alan öğrencilerin 
@@ -1858,7 +944,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/asil-listeden
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13179@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270113
 SUMMARY:Uluslararası misafir öğrenci ve uluslararası değişim öğrenc
@@ -1874,7 +960,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/uluslararasi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13181@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Yedek listeden lisansüstü programlara kabul edilen öğrencilerin
@@ -1890,7 +976,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yedek-listede
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13191@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Akademik kayıt sisteminin açılışı (10:00)
@@ -1905,7 +991,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13199@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Ders onay (consent) sisteminin öğretim elemanına kapanışı (21
@@ -1921,7 +1007,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onay-con
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13201@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Akademik kayıt sisteminin öğrenci erişimine kapanışı (23:59)
@@ -1936,7 +1022,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13207@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270128
 SUMMARY:Ders ekleme/bırakma dönemi
@@ -1951,7 +1037,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-eklemebi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13209@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Ders ekleme/bırakma dönemi için akademik kayıt sisteminin açı
@@ -1967,7 +1053,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-eklemebi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13215@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Ders ekleme/bırakma dönemi için akademik kayıt sisteminin öğr
@@ -1983,7 +1069,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-eklemebi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13602@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Kayıt ödeme sisteminin kapanışı (17:00)
@@ -1998,7 +1084,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kayit-odeme-s
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13217@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Ders ekleme/bırakma dönemi için akademik kayıt sisteminin danı
@@ -2014,7 +1100,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-eklemebi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13237@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Yaz Öğretimi ön kayıt ödeme sisteminin açılışı (10:00)
@@ -2029,7 +1115,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13231@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:Dersten çekilme için akademik kayıt sisteminin açılışı (10:
@@ -2045,7 +1131,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/dersten-cekil
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13243@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270326
 SUMMARY:Dersten çekilme için akademik kayıt sisteminin öğrenci erişim
@@ -2061,7 +1147,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/dersten-cekil
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13245@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Dersten çekilme için akademik kayıt sisteminin danışman erişi
@@ -2077,7 +1163,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/dersten-cekil
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13262@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270410
 SUMMARY:Yaz Öğretimi ön kayıtları
@@ -2092,7 +1178,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13264@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Yaz Öğretimi kayıtları için akademik kayıt sisteminin öğren
@@ -2108,7 +1194,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13268@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Yaz Öğretimi ön kayıt ödeme sisteminin kapanışı (16:00)
@@ -2123,7 +1209,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13604@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Kayıt sisteminin öğrenci erişimine kapanışı (19:00)
@@ -2138,7 +1224,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kayit-sistemi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13309@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:Yaz Öğretimi ve II. Öğretim Yüksek Lisans Programları Yaz Dö
@@ -2154,7 +1240,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13334@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270629
 SUMMARY:Yaz Öğretimi kesin kayıtları ve II. Öğretim Yüksek Lisans Pr
@@ -2170,7 +1256,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13336@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270629
 SUMMARY:Yaz Öğretimi kesin kayıtları ve II. Öğretim Yüksek Lisans Pr
@@ -2187,7 +1273,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13342@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Ders onayı (consent) sisteminin öğretim elemanına kapanışı (
@@ -2203,7 +1289,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13344@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Yaz Öğretimi kesin kayıtları ve II. Öğretim Yüksek Lisans Pr
@@ -2220,7 +1306,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13350@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:Yaz Öğretimi kesin kayıtları ve II. Öğretim Yüksek Lisans Pr
@@ -2237,7 +1323,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13360@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:Yaz öğretimi ve II. Öğretim Yüksek Lisans Programlarının Yaz
@@ -2254,7 +1340,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13366@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270709
 SUMMARY:Yaz Öğretimi ve II. Öğretim Yüksek Lisans Programlarının Yaz
@@ -2270,7 +1356,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-14215@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 SUMMARY:Yaz Öğretimi ve II. Öğretim Yüksek Lisans Programlarının Yaz
@@ -2287,7 +1373,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-14216@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 SUMMARY:Registration system for Second Education Masters Programs Summer Se
@@ -2303,7 +1389,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/registration-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13372@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
 SUMMARY:Ders onayı (consent) sisteminin öğretim elemanına kapanışı (
@@ -2319,7 +1405,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13374@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
 SUMMARY:Yaz Öğretimi ve II. Öğretim Yüksek Lisans Programlarının Yaz
@@ -2336,7 +1422,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13376@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270710
 SUMMARY:Lisansüstü programların 2027 Güz yarıyılına kabul kararları
@@ -2352,7 +1438,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/lisansustu-pr
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13378@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270710
 SUMMARY:Yaz Öğretimi ve II. Öğretim Yüksek Lisans Programlarının Yaz
@@ -2369,7 +1455,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13406@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270730
 SUMMARY:Yaz Öğretimi ve II. Öğretim Yüksek Lisans Programlarının Yaz
@@ -2386,7 +1472,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13404@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270731
 SUMMARY:Yaz Dönemi ve II. Öğretim Yüksek Lisans Programlarının Yaz D
@@ -2402,7 +1488,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-donemi-ve
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13408@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:Yaz Öğretimi ve II. Öğretim Yüksek Lisans Programlarının Yaz
@@ -2419,7 +1505,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13410@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:II. Öğretim Yüksek Lisans Programlarının Yaz Dönemi dersten 
@@ -2436,7 +1522,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ii-ogretim-yu
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13427@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270812
 SUMMARY:Asıl listeden kurum dışı yatay geçiş ile kabul edilen öğren
@@ -2452,7 +1538,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/asil-listeden
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13429@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270812
 SUMMARY:Asıl listeden ÇAP ve yan dal kabulü alan öğrencilerin ilgili p
@@ -2469,7 +1555,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/asil-listeden
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13451@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270821
 SUMMARY:Uluslararası Misafir öğrenci ve Uluslararası Değişim öğrenc
@@ -2485,7 +1571,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/uluslararasi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13465@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270904
 SUMMARY:Asıl listeden lisansüstü programlara kabul alan öğrencilerin 
@@ -2501,7 +1587,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/asil-listeden
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13473@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270907
 SUMMARY:Yedek listeden lisansüstü programlara kabul edilen öğrencilerin

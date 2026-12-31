@@ -9,377 +9,8 @@ X-WR-TIMEZONE:Europe/Istanbul
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:boun-academic-8840@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250109
-DTEND;VALUE=DATE:20250110
-SUMMARY:YADYOK Düzey Belirleme Sınavı (DBS) (Lisansüstü Hazırlık Sı
- nıfı için başvuru yapan adaylar için)
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-duzey-belirleme-sinavi-dbs-lisansustu-/884
- 0\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-duzey-
- belirleme-sinavi-dbs-lisansustu-/8840
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8841@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250110
-DTEND;VALUE=DATE:20250111
-SUMMARY:YADYOK Hazırlık Okulu Ders Değerlendirme dönemi son günü (23:
- 59)
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-hazirlik-okulu-ders-degerlendirme-done/884
- 1\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-hazirl
- ik-okulu-ders-degerlendirme-done/8841
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8842@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250110
-DTEND;VALUE=DATE:20250111
-SUMMARY:YADYOK Program II\, III\, IV derslerinin son günü
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-program-ii-iii-iv-derslerinin-son-gunu/884
- 2\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-progra
- m-ii-iii-iv-derslerinin-son-gunu/8842
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8844@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250113
-DTEND;VALUE=DATE:20250114
-SUMMARY:YADYOK Düzey Belirleme Sınavı (DBS) sonuçlarının açıklanmas
- ı
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-duzey-belirleme-sinavi-dbs-sonuclarini/884
- 4\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-duzey-
- belirleme-sinavi-dbs-sonuclarini/8844
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8846@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250114
-DTEND;VALUE=DATE:20250115
-SUMMARY:YADYOK İngilizce Yeterlik Sınavı (BUEPT)
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-ingilizce-yeterlik-sinavi-buept/8846\n\nOt
- omatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-ingili
- zce-yeterlik-sinavi-buept/8846
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8849@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250117
-DTEND;VALUE=DATE:20250118
-SUMMARY:YADYOK Program I derslerinin son günü
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-program-i-derslerinin-son-gunu/8849\n\nOto
- matik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-progra
- m-i-derslerinin-son-gunu/8849
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8857@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250123
-DTEND;VALUE=DATE:20250124
-SUMMARY:YADYOK İngilizce Yeterlik Sınavı (BUEPT) sonuçlarının Kayıt 
- İşleri Şube Müdürlüğüne bildirilmesi için son gün
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-ingilizce-yeterlik-sinavi-buept-sonucl/885
- 7\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-ingili
- zce-yeterlik-sinavi-buept-sonucl/8857
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8879@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250210
-DTEND;VALUE=DATE:20250211
-SUMMARY:Derslerin başlaması (YADYOK dersleri dahil)
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/derslerin-baslamasi-yadyok-dersleri-dahil/8879\n\
- nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/derslerin-bas
- lamasi-yadyok-dersleri-dahil/8879
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8892@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250324
-DTEND;VALUE=DATE:20250325
-SUMMARY:YADYOK derslerinin başlaması
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-derslerinin-baslamasi/8892\n\nOtomatik Sen
- kronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-dersle
- rinin-baslamasi/8892
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8909@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250428
-DTEND;VALUE=DATE:20250503
-SUMMARY:Bahar Tatili
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/bahar-tatili/8909\n\nOtomatik Senkronize Boğazi
- çi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/bahar-tatili/
- 8909
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8921@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250521
-DTEND;VALUE=DATE:20250522
-SUMMARY:YADYOK derslerinin son günü
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-derslerinin-son-gunu/8921\n\nOtomatik Senk
- ronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-dersle
- rinin-son-gunu/8921
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8925@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250528
-DTEND;VALUE=DATE:20250529
-SUMMARY:YADYOK İngilizce Yeterlik Sınavı (BUEPT)
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-ingilizce-yeterlik-sinavi-buept/8925\n\nOt
- omatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-ingili
- zce-yeterlik-sinavi-buept/8925
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8934@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250611
-DTEND;VALUE=DATE:20250612
-SUMMARY:YADYOK İngilizce Yeterlik Sınavı (BUEPT) sonuçlarının Kayıt 
- İşleri Şube Müdürlüğü'ne bildirilmesi için son gün
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-ingilizce-yeterlik-sinavi-buept-sonucl/893
- 4\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-ingili
- zce-yeterlik-sinavi-buept-sonucl/8934
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8946@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250623
-DTEND;VALUE=DATE:20250624
-SUMMARY:YADYOK Yaz Okulu derslerinin başlaması (tüm programlar için)
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-yaz-okulu-derslerinin-baslamasi-tum-pr/894
- 6\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-yaz-ok
- ulu-derslerinin-baslamasi-tum-pr/8946
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8952@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250624
-DTEND;VALUE=DATE:20250625
-SUMMARY:YADYOK Düzey Belirleme Sınavı (DBS) (Lisansüstü Hazırlık Sı
- nıfı için başvuru yapan adaylara)(10:00)
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-duzey-belirleme-sinavi-dbs-lisansustu-/895
- 2\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-duzey-
- belirleme-sinavi-dbs-lisansustu-/8952
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8953@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250627
-DTEND;VALUE=DATE:20250628
-SUMMARY:YADYOK Düzey Belirleme Sınavı (DBS) sonuçlarının açıklanmas
- ı
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-duzey-belirleme-sinavi-dbs-sonuclarini/895
- 3\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-duzey-
- belirleme-sinavi-dbs-sonuclarini/8953
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8983@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250801
-DTEND;VALUE=DATE:20250802
-SUMMARY:YADYOK Yaz Okulu Program II ve III derslerinin sonu
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-yaz-okulu-program-ii-ve-iii-derslerini/898
- 3\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-yaz-ok
- ulu-program-ii-ve-iii-derslerini/8983
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-8994@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250812
-DTEND;VALUE=DATE:20250813
-SUMMARY:YADYOK Yaz İngilizce Yeterlik Sınavı (BUEPT)
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-yaz-ingilizce-yeterlik-sinavi-buept/8994\n
- \nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-yaz-in
- gilizce-yeterlik-sinavi-buept/8994
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9000@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250821
-DTEND;VALUE=DATE:20250822
-SUMMARY:YADYOK Yaz İngilizce Yeterlik Sınavı (BUEPT) sonuçlarının Kay
- ıt İşleri Şube Müdürlüğüne bildirilmesi için son gün
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-yaz-ingilizce-yeterlik-sinavi-buept-so/900
- 0\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-yaz-in
- gilizce-yeterlik-sinavi-buept-so/9000
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9011@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250908
-DTEND;VALUE=DATE:20250909
-SUMMARY:YADYOK Güz İngilizce Yeterlik Sınavı (BUEPT)
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-guz-ingilizce-yeterlik-sinavi-buept/9011\n
- \nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-guz-in
- gilizce-yeterlik-sinavi-buept/9011
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9027@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250922
-DTEND;VALUE=DATE:20250923
-SUMMARY:YADYOK Düzey Belirleme Sınavı (DBS) (10:00)
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-duzey-belirleme-sinavi-dbs-1000/9027\n\nOt
- omatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-duzey-
- belirleme-sinavi-dbs-1000/9027
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9028@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250923
-DTEND;VALUE=DATE:20250924
-SUMMARY:YADYOK Düzey Belirleme Sınavı (DBS) sonuçlarının açıklanmas
- ı
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-duzey-belirleme-sinavi-dbs-sonuclarini/902
- 8\n\nOtomatik Senkronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-duzey-
- belirleme-sinavi-dbs-sonuclarini/9028
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9029@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20250924
-DTEND;VALUE=DATE:20250925
-SUMMARY:YADYOK derslerinin başlaması
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-derslerinin-baslamasi/9029\n\nOtomatik Sen
- kronize Boğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-dersle
- rinin-baslamasi/9029
-END:VEVENT
-BEGIN:VEVENT
-UID:boun-academic-9044@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
-DTSTART;VALUE=DATE:20251110
-DTEND;VALUE=DATE:20251115
-SUMMARY:YADYOK Kış Tatili
-DESCRIPTION:Kategori: YADYOK\n\nDetaylar: https://akademiktakvim.bogazici.e
- du.tr/tr/events/akademik/yadyok-kis-tatili/9044\n\nOtomatik Senkronize Bo
- ğaziçi Üniversitesi Akademik Takvimi
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:YADYOK
-URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-kis-ta
- tili/9044
-END:VEVENT
-BEGIN:VEVENT
 UID:boun-academic-9060@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20251222
 DTEND;VALUE=DATE:20260109
 SUMMARY:YADYOK Hazırlık Okulu Ders Değerlendirme dönemi
@@ -394,7 +25,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-hazirl
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9070@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260109
 DTEND;VALUE=DATE:20260110
 SUMMARY:YADYOK Hazırlık Okulu Ders Değerlendirme dönemi son günü (23:
@@ -410,7 +41,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-hazirl
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9071@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260109
 DTEND;VALUE=DATE:20260110
 SUMMARY:YADYOK Program II\, III\, IV derslerinin son günü
@@ -425,7 +56,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-progra
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9073@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260112
 DTEND;VALUE=DATE:20260113
 SUMMARY:YADYOK Düzey Belirleme Sınavı (DBS) (Lisansüstü Hazırlık Sı
@@ -441,7 +72,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-duzey-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9075@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260113
 DTEND;VALUE=DATE:20260114
 SUMMARY:YADYOK İngilizce Yeterlik Sınavı (BUEPT)
@@ -456,7 +87,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-ingili
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9079@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260115
 DTEND;VALUE=DATE:20260116
 SUMMARY:YADYOK Düzey Belirleme Sınavı (DBS) sonuçlarının açıklanmas
@@ -472,7 +103,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-duzey-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9080@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260116
 DTEND;VALUE=DATE:20260117
 SUMMARY:YADYOK Program I derslerinin son günü
@@ -487,7 +118,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-progra
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9147@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:Ders değerlendirme dönemi son günü (23:59)
@@ -502,7 +133,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-degerlen
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9152@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:YADYOK derslerinin son günü
@@ -517,7 +148,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-dersle
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9157@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260602
 DTEND;VALUE=DATE:20260603
 SUMMARY:YADYOK İngilizce Yeterlik Sınavı (BUEPT)
@@ -532,7 +163,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-ingili
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9181@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260625
 DTEND;VALUE=DATE:20260626
 SUMMARY:YADYOK Düzey Belirleme Sınavı (DBS) (Lisansüstü Hazırlık Sı
@@ -548,7 +179,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-duzey-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9182@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260629
 DTEND;VALUE=DATE:20260630
 SUMMARY:YADYOK Düzey Belirleme Sınavı (DBS) sonuçlarının açıklanmas
@@ -564,7 +195,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-duzey-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9170@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260629
 DTEND;VALUE=DATE:20260630
 SUMMARY:YADYOK Yaz Okulu derslerinin başlaması (tüm programlar için)
@@ -579,7 +210,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-yaz-ok
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9226@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260818
 DTEND;VALUE=DATE:20260819
 SUMMARY:YADYOK Yaz İngilizce Yeterlik Sınavı (BUEPT)
@@ -594,7 +225,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-yaz-in
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9230@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:YADYOK Yaz İngilizce Yeterlik Sınavı (BUEPT) sonuçlarının Ö
@@ -610,7 +241,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-yaz-in
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12997@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:YADYOK Güz İngilizce Yeterlik Sınavı (BUEPT)
@@ -625,7 +256,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-guz-in
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13025@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260921
 DTEND;VALUE=DATE:20260922
 SUMMARY:YADYOK Düzey Belirleme Sınavı (DBS) (10:00)
@@ -640,7 +271,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-duzey-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13029@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:YADYOK Düzey Belirleme Sınavı (DBS) sonuçlarının açıklanmas
@@ -656,7 +287,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-duzey-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13031@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260924
 SUMMARY:YADYOK derslerinin başlaması
@@ -671,7 +302,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-dersle
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13105@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261226
 SUMMARY:YADYOK Hazırlık Okulu Ders Değerlendirme dönemi
@@ -686,7 +317,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-hazirl
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13123@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:YADYOK Program II\, III\, IV derslerinin son günü
@@ -701,7 +332,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-progra
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13137@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:YADYOK Düzey Belirleme Sınavı (DBS) (Lisansüstü Hazırlık Sı
@@ -717,7 +348,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-duzey-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13131@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:YADYOK İngilizce Yeterlik Sınavı (BUEPT)
@@ -732,7 +363,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-ingili
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13139@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:YADYOK Düzey Belirleme Sınavı (DBS) sonuçlarının açıklanmas
@@ -748,7 +379,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-duzey-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13125@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:YADYOK Hazırlık Okulu Ders Değerlendirme dönemi son günü (23:
@@ -764,7 +395,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-hazirl
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13143@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:YADYOK Program I derslerinin son günü
@@ -779,7 +410,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-progra
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13260@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270508
 SUMMARY:YADYOK Hazırlık Okulu Ders değerlendirme dönemi
@@ -794,7 +425,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-hazirl
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13293@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:YADYOK derslerinin son günü (tüm programlar için)
@@ -809,7 +440,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-dersle
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13295@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:YADYOK Hazırlık Okulu Ders Değerlendirme dönemi son günü (23:
@@ -825,7 +456,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-hazirl
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13297@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:YADYOK İngilizce Yeterlik Sınavı (BUEPT)
@@ -840,7 +471,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-ingili
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13316@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:YADYOK Düzey Belirleme Sınavı (DBS) (Lisansüstü Hazırlık Sı
@@ -856,7 +487,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-duzey-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13318@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:YADYOK Yaz Okulu derslerinin başlaması (tüm programlar için)
@@ -871,7 +502,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-yaz-ok
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13364@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:YADYOK Düzey Belirleme Sınavı (DBS) sonuçlarının açıklanmas
@@ -887,7 +518,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-duzey-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13402@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270814
 SUMMARY:YADYOK Hazırlık Okulu Ders değerlendirme dönemi
@@ -902,7 +533,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-hazirl
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13443@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 SUMMARY:YADYOK Hazırlık Okulu Ders Değerlendirme dönemi son günü
@@ -917,7 +548,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-hazirl
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13447@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:YADYOK Yaz İngilizce Yeterlik Sınavı (BUEPT)
@@ -932,7 +563,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-yaz-in
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13457@bogazici.edu.tr
-DTSTAMP:20261231T114511Z
+DTSTAMP:20261231T213851Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:YADYOK Yaz İngilizce Yeterlik Sınavı (BUEPT) sonuçlarının Ö
