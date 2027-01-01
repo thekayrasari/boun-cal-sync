@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:boun-academic-9065@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:Yılbaşı (Tatil)
@@ -25,7 +25,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yilbasi-tatil
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9067@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260102
 DTEND;VALUE=DATE:20260103
 SUMMARY:2026 Güz yarıyılında görevlendirilecek yabancı uyruklu öğre
@@ -41,7 +41,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/2026-guz-yari
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9074@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260112
 DTEND;VALUE=DATE:20260113
 SUMMARY:Mazeret Komisyonu Toplantısı (Saat 13:30)
@@ -56,7 +56,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/mazeret-komis
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9077@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260114
 DTEND;VALUE=DATE:20260115
 SUMMARY:2025/2026 II. yarıyılında açılan derslerin gün ve saat deği
@@ -73,7 +73,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/20252026-ii-y
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9078@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260114
 DTEND;VALUE=DATE:20260115
 SUMMARY:Lisansüstü başvurularının programlara gönderilmesi için son 
@@ -89,7 +89,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/lisansustu-ba
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9081@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260116
 DTEND;VALUE=DATE:20260117
 SUMMARY:Yaz Öğretiminde görevlendirilecek yabancı uyruklu öğretim üy
@@ -105,7 +105,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimin
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9084@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260119
 DTEND;VALUE=DATE:20260123
 SUMMARY:Kurum içi yatay geçiş için başvuru dönemi
@@ -120,7 +120,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kurum-ici-yat
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9087@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260122
 DTEND;VALUE=DATE:20260123
 SUMMARY:YADYOK İngilizce Yeterlik Sınavı (BUEPT) sonuçlarının Kayıt 
@@ -136,7 +136,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-ingili
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9089@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260122
 DTEND;VALUE=DATE:20260123
 SUMMARY:2026-2027 Akademik Yılı için lisansüstü programlara asgari ba
@@ -153,7 +153,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/2026-2027-aka
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9090@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260122
 DTEND;VALUE=DATE:20260123
 SUMMARY:2026 Güz yarıyılı için lisansüstü programların kontenjan ö
@@ -170,7 +170,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/2026-guz-yari
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9091@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260128
 DTEND;VALUE=DATE:20260129
 SUMMARY:Yönetim Kurullarının kurum içi yatay geçiş\, ÇAP\, yan dal k
@@ -188,7 +188,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yonetim-kurul
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9096@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260129
 DTEND;VALUE=DATE:20260130
 SUMMARY:Asıl listeden ÇAP ve yan dal kabulü alan öğrencilerin ilgili p
@@ -205,7 +205,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/asil-listeden
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9098@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260130
 DTEND;VALUE=DATE:20260131
 SUMMARY:Yedek listeden ÇAP ve yan dal kabulü alan öğrencilerin ilgili p
@@ -222,7 +222,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yedek-listede
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9100@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260202
 DTEND;VALUE=DATE:20260203
 SUMMARY:Birimler tarafından kota girişleri ve danışman atama işlemleri
@@ -238,7 +238,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/birimler-tara
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9102@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260203
 DTEND;VALUE=DATE:20260206
 SUMMARY:Çevrimiçi kayıt dönemi
@@ -253,7 +253,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/cevrimici-kay
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9103@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260203
 DTEND;VALUE=DATE:20260204
 SUMMARY:Akademik kayıt sisteminin açılışı (10:00)
@@ -268,7 +268,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9105@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260204
 DTEND;VALUE=DATE:20260205
 SUMMARY:Akademik kayıt danışmanı ile görüşme günü
@@ -283,7 +283,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9111@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260216
 DTEND;VALUE=DATE:20260219
 SUMMARY:Ders ekleme/bırakma dönemi
@@ -298,7 +298,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-eklemebi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9114@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260218
 DTEND;VALUE=DATE:20260219
 SUMMARY:Ders onayı (consent) sisteminin öğrenciye kapanışı (14:00)
@@ -313,7 +313,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9115@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260218
 DTEND;VALUE=DATE:20260219
 SUMMARY:Ders ekleme/bırakma dönemi için akademik kayıt sisteminin öğr
@@ -329,7 +329,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-eklemebi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9116@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260218
 DTEND;VALUE=DATE:20260219
 SUMMARY:Ders onayı (consent) sisteminin öğretim elemanına kapanışı (
@@ -345,7 +345,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9117@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260219
 DTEND;VALUE=DATE:20260220
 SUMMARY:Ders ekleme/bırakma dönemi için akademik kayıt sisteminin danı
@@ -361,7 +361,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-eklemebi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9118@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:2026 Güz yarıyılı için istenen ders programı değişiklikleri
@@ -379,7 +379,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/2026-guz-yari
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9119@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260319
 DTEND;VALUE=DATE:20260320
 SUMMARY:Arife (Saat 13.00’dan sonra tatil)
@@ -394,7 +394,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/arife-saat-13
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9120@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260323
 SUMMARY:Ramazan Bayramı (Tatil)
@@ -409,7 +409,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ramazan-bayra
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9121@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260326
 DTEND;VALUE=DATE:20260327
 SUMMARY:2026 Güz yarıyılı "kitle dersleri" program önerilerinin Öğre
@@ -425,7 +425,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/2026-guz-yari
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9123@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20260418
 SUMMARY:Dersten çekilme dönemi
@@ -440,7 +440,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/dersten-cekil
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9125@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20260414
 SUMMARY:II. Öğretim Yüksek Lisans Programlarında Yaz Döneminde açıla
@@ -457,7 +457,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ii-ogretim-yu
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9127@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20260414
 SUMMARY:Yaz Öğretiminde açılacak derslerin ilan edilmesi
@@ -472,7 +472,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimin
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9132@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:Yarıyıl sonu sınav tarihlerinde yapılacak değişiklik önerile
@@ -488,7 +488,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yariyil-sonu-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9134@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20260424
 SUMMARY:Ulusal Egemenlik ve Çocuk Bayramı (Tatil)
@@ -503,7 +503,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ulusal-egemen
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9136@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Emek ve Dayanışma günü (Tatil)
@@ -518,7 +518,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/emek-ve-dayan
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9137@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
 SUMMARY:2026 Güz yarıyılında verilecek tüm derslerin program öneriler
@@ -535,7 +535,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/2026-guz-yari
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9141@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:2026 Güz yarıyılında kurum içi ve dışı yatay geçiş ÇAP v
@@ -553,7 +553,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/2026-guz-yari
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9150@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260519
 DTEND;VALUE=DATE:20260520
 SUMMARY:Gençlik ve Spor Bayramı (Tatil)
@@ -568,7 +568,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/genclik-ve-sp
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9153@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:Uluslararası Misafir öğrencilerin ve Uluslararası Değişim ö
@@ -584,7 +584,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/uluslararasi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9154@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
 SUMMARY:Arife (Saat 13:00’ dan sonra tatil)
@@ -599,7 +599,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/arife-saat-13
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9155@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260531
 SUMMARY:Kurban Bayramı (Tatil)
@@ -614,7 +614,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kurban-bayram
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9159@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260610
 DTEND;VALUE=DATE:20260611
 SUMMARY:Mazeret Komisyonu Toplantısı (Saat 13:30)
@@ -629,7 +629,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/mazeret-komis
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9161@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260611
 DTEND;VALUE=DATE:20260612
 SUMMARY:YADYOK İngilizce Yeterlik Sınavı (BUEPT) sonuçlarının Öğren
@@ -645,7 +645,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-ingili
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9162@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260611
 DTEND;VALUE=DATE:20260612
 SUMMARY:I. ve II. Öğretim lisansüstü programları başvurularının son
@@ -661,7 +661,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/i-ve-ii-ogret
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9201@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:Lisans programlarına yurt dışından öğrenci kabulü başvuru d
@@ -677,7 +677,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/lisans-progra
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9167@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260618
 DTEND;VALUE=DATE:20260619
 SUMMARY:I. ve II. Öğretim lisansüstü başvurularının programlara gön
@@ -693,7 +693,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/i-ve-ii-ogret
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9178@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260623
 DTEND;VALUE=DATE:20260624
 SUMMARY:2027 Bahar yarıyılında görevlendirilecek yabancı uyruklu öğr
@@ -709,7 +709,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/2027-bahar-ya
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9180@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260624
 DTEND;VALUE=DATE:20260625
 SUMMARY:Yönetim kurullarının mezuniyet kararı alması için son gün
@@ -724,7 +724,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yonetim-kurul
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9216@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:Lisans programlarına yurt dışından öğrenci kabul kararların
@@ -740,7 +740,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/lisans-progra
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9218@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260630
 DTEND;VALUE=DATE:20260701
 SUMMARY:Lisans programlarına yurt dışından öğrenci kabul kararları i
@@ -756,7 +756,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/lisans-progra
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9219@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Lisans programlarına yurt dışından öğrenci kabul kararları i
@@ -772,7 +772,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/lisans-progra
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9185@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:2027 Bahar yarıyılı için istenen ders programı değişiklikler
@@ -790,7 +790,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/2027-bahar-ya
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9195@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260708
 DTEND;VALUE=DATE:20260709
 SUMMARY:Uluslararası Misafir öğrenci ve Uluslararası Değişim öğrenc
@@ -808,7 +808,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/uluslararasi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9196@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260709
 DTEND;VALUE=DATE:20260710
 SUMMARY:Enstitü Yönetim Kurullarının lisansüstü programların 2026 G
@@ -826,7 +826,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/enstitu-yonet
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13946@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260710
 DTEND;VALUE=DATE:20260711
 SUMMARY:Birinci başvuru döneminde lisans programlarına yurt dışından 
@@ -843,7 +843,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/birinci-basvu
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9198@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260715
 DTEND;VALUE=DATE:20260716
 SUMMARY:Demokrasi ve Özgürlük Günü (Tatil)
@@ -858,7 +858,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/demokrasi-ve-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13947@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
 SUMMARY:İkinci başvuru döneminde lisans programlarına yurt dışından 
@@ -874,7 +874,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ikinci-basvur
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9199@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
 SUMMARY:Kurum içi ve dışı yatay geçiş başvuru dosyalarının Fakült
@@ -890,7 +890,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kurum-ici-ve-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9204@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260730
 DTEND;VALUE=DATE:20260731
 SUMMARY:ÇAP ve yan dal kabul kararlarının Fakülte Öğrenci İşleri so
@@ -907,7 +907,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/cap-ve-yan-da
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9205@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260730
 DTEND;VALUE=DATE:20260731
 SUMMARY:Kurum içi ve dışı yatay geçiş kabul kararlarının Fakülte 
@@ -924,7 +924,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kurum-ici-ve-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13948@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:İkinci başvuru döneminde lisans programlarına yurt dışından 
@@ -940,7 +940,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ikinci-basvur
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13949@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260804
 DTEND;VALUE=DATE:20260807
 SUMMARY:2026-2027 Akademik yılında lisans programlarına yurt dışından
@@ -957,7 +957,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/2026-2027-aka
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9210@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
 SUMMARY:Asıl listeden kurum içi yatay geçiş kabulü alan öğrencilerin
@@ -974,7 +974,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/asil-listeden
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9213@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:Yedek listeden kurum içi yatay geçiş kabulü alan öğrencilerin
@@ -991,7 +991,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yedek-listede
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9214@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:Yedek listeden kurum dışı yatay geçiş ile kabul edilen öğren
@@ -1007,7 +1007,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yedek-listede
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9215@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:Yedek listeden ÇAP ve yan dal kabulü alan öğrencilerin ilgili p
@@ -1024,7 +1024,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yedek-listede
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9217@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:YADYOK Yaz Okulu Program II ve III derslerinin sonu
@@ -1039,7 +1039,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-yaz-ok
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13950@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:İkinci başvuru döneminde lisans programlarına yurt dışından 
@@ -1055,7 +1055,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ikinci-basvur
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13951@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260812
 DTEND;VALUE=DATE:20260813
 SUMMARY:İkinci başvuru döneminde lisans programlarına yurt dışından 
@@ -1071,7 +1071,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ikinci-basvur
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13952@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:İkinci başvuru döneminde lisans programlarına yurt dışından 
@@ -1087,7 +1087,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ikinci-basvur
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9224@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:YADYOK Program I Yaz Okulu derslerinin sonu
@@ -1102,7 +1102,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-progra
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9229@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:Merkezi yatay geçiş puanıyla başvuru yapanları değerlendirmek
@@ -1118,7 +1118,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/merkezi-yatay
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9231@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:Merkezi yatay geçiş kabul kararları için ÜYK toplanması için
@@ -1134,7 +1134,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/merkezi-yatay
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9232@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260827
 DTEND;VALUE=DATE:20260828
 SUMMARY:2026/2027 I. yarıyılında açılan derslerin gün ve saat değiş
@@ -1151,7 +1151,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/20262027-i-ya
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9233@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Zafer Bayramı (Tatil)
@@ -1166,7 +1166,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/zafer-bayrami
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9234@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Merkezi puanla yatay geçiş kabullerinin ilanı
@@ -1181,7 +1181,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/merkezi-puanl
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9236@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:Merkezi puanla yatay geçiş kapsamında kabul edilen öğrencileri
@@ -1197,7 +1197,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/merkezi-puanl
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13953@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260909
 SUMMARY:İkinci başvuru döneminde asıl listeden Lisans programlarına yu
@@ -1214,7 +1214,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ikinci-basvur
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9238@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Lisansüstü programlara yedek listeden kabul edilen öğrencilerin
@@ -1230,7 +1230,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/lisansustu-pr
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13954@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260911
 SUMMARY:İkinci başvuru döneminde yedek listeden Lisans programlarına yu
@@ -1247,7 +1247,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ikinci-basvur
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13001@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:YADYOK Güz İngilizce Yeterlik Sınavı (BUEPT) sonuçlarının Ka
@@ -1263,7 +1263,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-guz-in
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13005@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:Birimler tarafından kota girişleri ve danışman atama işlemleri
@@ -1279,7 +1279,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/birimler-tara
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13007@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260918
 SUMMARY:Çevrimiçi kayıt dönemi
@@ -1294,7 +1294,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/cevrimici-kay
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13011@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:Akademik kayıt danışmanı ile görüşme günü
@@ -1309,7 +1309,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13019@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Akademik kayıt sisteminin danışman erişimine kapanışı (23:59
@@ -1325,7 +1325,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-9241@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Yaz Dönemi sonunda sonlanan II. Öğretim Yüksek Lisans Programla
@@ -1341,7 +1341,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-donemi-so
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13037@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260928
 DTEND;VALUE=DATE:20260929
 SUMMARY:Akademik kayıt danışmanı ile görüşme günü
@@ -1356,7 +1356,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13039@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Kayıt ödeme sisteminin kapanışı (17:00)
@@ -1371,7 +1371,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kayit-odeme-s
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13041@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Ders ekleme/bırakma dönemi ders onay (consent) sisteminin öğren
@@ -1387,7 +1387,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-eklemebi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13043@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Ders ekleme/bırakma dönemi ders onay (consent) sisteminin öğret
@@ -1403,7 +1403,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-eklemebi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13049@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:Bahar yarıyılında açılacak kitle dersleri için gün ve saat 
@@ -1420,7 +1420,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/bahar-yariyil
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13094@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:2027 Bahar yarıyılı için lisansüstü programların kontenjan 
@@ -1437,7 +1437,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/2027-bahar-ya
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13063@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:Bahar yarıyılı için kurum içi yatay geçiş ÇAP ve yan dal as
@@ -1454,7 +1454,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/bahar-yariyil
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13051@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Saat 13:00'den sonra tatil
@@ -1469,7 +1469,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/saat-1300den-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13053@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:Cumhuriyet Bayramı (Tatil)
@@ -1484,7 +1484,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/cumhuriyet-ba
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13061@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:Bahar yarıyılında açılacak tüm derslerin gün ve saat öneril
@@ -1501,7 +1501,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/bahar-yariyil
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13075@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261114
 SUMMARY:Dersten çekilme dönemi
@@ -1516,7 +1516,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/dersten-cekil
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13059@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Atatürk'ü anma günü
@@ -1531,7 +1531,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ataturku-anma
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13079@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Akademik kayıt danışmanı ile görüşme günü
@@ -1546,7 +1546,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13083@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Yarıyıl sonu sınav tarihlerinde yapılacak değişiklik önerile
@@ -1562,7 +1562,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yariyil-sonu-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13249@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Enstitü Müdürlüklerinin tez dersleri (690\,790) ile ilgili şub
@@ -1579,7 +1579,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/enstitu-mudur
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13090@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Uluslararası Misafir öğrenci ve Uluslararası Değişim öğrenc
@@ -1597,7 +1597,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/uluslararasi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13099@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Yaz Öğretiminde açılacak derslerin Öğrenci İşleri Daire Ba
@@ -1613,7 +1613,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimin
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13155@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:2026/2027 II. yarıyılında açılan derslerin gün ve saat deği
@@ -1630,7 +1630,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/20262027-ii-y
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13127@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Mazeret Komisyonu Toplantısı (Saat 13:30)
@@ -1645,7 +1645,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/mazeret-komis
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13135@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Lisansüstü başvurularının programlara gönderilmesi için son 
@@ -1661,7 +1661,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/lisansustu-ba
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13149@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261231
 SUMMARY:Kurum içi yatay geçiş için başvuru dönemi
@@ -1676,7 +1676,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kurum-ici-yat
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13166@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:YADYOK İngilizce Yeterlik Sınavı (BUEPT) sonuçlarının Öğren
@@ -1692,7 +1692,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-ingili
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13119@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Yılbaşı (Tatil)
@@ -1707,7 +1707,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yilbasi-tatil
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13121@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:2027 Güz yarıyılında görevlendirilecek yabancı uyruklu öğre
@@ -1723,7 +1723,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/2027-guz-yari
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13167@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Fakültelerin kurum içi yatay geçiş kabul kararlarını çevrim 
@@ -1739,7 +1739,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/fakultelerin-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-14209@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Fakültelerin ÇAP ve yan dal kabul kararlarını çevrim içi baş
@@ -1755,7 +1755,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/fakultelerin-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-17017@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Asıl listeden kurum içi yatay geçiş kabulü alan öğrencilerin
@@ -1771,7 +1771,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/asil-listeden
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13177@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Asıl listeden ÇAP ve yan dal kabulü alan öğrencilerin ilgili p
@@ -1787,7 +1787,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/asil-listeden
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13183@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Yedek listeden ÇAP ve yan dal kabulü alan öğrencilerin ilgili p
@@ -1803,7 +1803,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yedek-listede
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13173@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Asıl listeden kurum içi yatay geçiş kabulü alan öğrencilerin
@@ -1819,7 +1819,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/asil-listeden
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-17022@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Yedek listeden kurum içi yatay geçiş kabulü alan öğrencilerin
@@ -1835,7 +1835,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yedek-listede
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13185@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Birimler tarafından kota girişleri ve danışman atama işlemleri
@@ -1851,7 +1851,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/birimler-tara
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-14211@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Yedek listeden kurum içi yatay geçiş kabulü alan öğrencilerin
@@ -1867,7 +1867,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yedek-listede
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13189@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270116
 SUMMARY:Çevrimiçi kayıt dönemi
@@ -1882,7 +1882,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/cevrimici-kay
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13195@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Akademik kayıt danışmanı ile görüşme günü
@@ -1897,7 +1897,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13141@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Yaz Öğretiminde görevlendirilecek yabancı uyruklu öğretim üy
@@ -1913,7 +1913,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimin
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13211@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Ders onayı (consent) sisteminin öğrenciye kapanışı (14:00)
@@ -1928,7 +1928,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13203@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Akademik kayıt sisteminin danışman erişimine kapanışı (23:59
@@ -1944,7 +1944,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13157@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:2027-2028 Akademik Yılı için lisansüstü programlara asgari ba
@@ -1961,7 +1961,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/2027-2028-aka
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13159@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:2027 Güz yarıyılı için lisansüstü programların kontenjan ö
@@ -1978,7 +1978,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/2027-guz-yari
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13213@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Ders onayı (consent) sisteminin öğretim elemanına kapanışı A
@@ -1994,7 +1994,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-14213@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Ders onayı (consent) sisteminin öğrenciye kapanışı Add/Drop (
@@ -2010,7 +2010,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13235@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Yaz Öğretiminde açılacak derslerin ilan edilmesi
@@ -2025,7 +2025,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yaz-ogretimin
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13221@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:2027 Güz yarıyılı için istenen ders programı değişiklikleri
@@ -2043,7 +2043,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/2027-guz-yari
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13229@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270327
 SUMMARY:Dersten çekilme dönemi
@@ -2058,7 +2058,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/dersten-cekil
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13239@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Akademik kayıt danışmanı ile görüşme günü
@@ -2073,7 +2073,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/akademik-kayi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13223@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:2027 Güz yarıyılı "kitle dersleri" program önerilerinin Öğre
@@ -2089,7 +2089,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/2027-guz-yari
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13247@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Yarıyıl sonu sınav tarihlerinde yapılacak değişiklik önerile
@@ -2105,7 +2105,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yariyil-sonu-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13250@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Enstitü Müdürlüklerinin tez dersleri (690\,790) ile ilgili şub
@@ -2122,7 +2122,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/enstitu-mudur
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13270@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Ders onayı (consent) sisteminin öğrenciye kapanışı (16:00)
@@ -2137,7 +2137,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13272@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Ders onayı (consent) sisteminin öğretim elemanına kapanışı (
@@ -2153,7 +2153,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13233@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:II. Öğretim Yüksek Lisans Programlarında Yaz Döneminde açıla
@@ -2170,7 +2170,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ii-ogretim-yu
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13252@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Ulusal Egemenlik ve Çocuk Bayramı (Tatil)
@@ -2185,7 +2185,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ulusal-egemen
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13256@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Emek ve Dayanışma günü (Tatil)
@@ -2200,7 +2200,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/emek-ve-dayan
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13258@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:2027 Güz yarıyılında verilecek tüm derslerin program öneriler
@@ -2217,7 +2217,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/2027-guz-yari
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13303@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Mazeret Komisyonu Toplantısı (Saat 14:00)
@@ -2232,7 +2232,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/mazeret-komis
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13266@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:2027 Güz yarıyılında kurum içi ve dışı yatay geçiş ÇAP v
@@ -2250,7 +2250,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/2027-guz-yari
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13354@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:Yönetim kurullarının mezuniyet kararı alması için son gün
@@ -2265,7 +2265,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yonetim-kurul
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13281@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Arife (Saat 13:00' dan sonra tatil)
@@ -2280,7 +2280,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/arife-saat-13
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13283@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270520
 SUMMARY:Kurban Bayramı (Tatil)
@@ -2295,7 +2295,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kurban-bayram
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13285@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:Gençlik ve Spor Bayramı (Tatil)
@@ -2310,7 +2310,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/genclik-ve-sp
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13299@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Uluslararası Misafir öğrencilerin ve Uluslararası Değişim ö
@@ -2326,7 +2326,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/uluslararasi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13305@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:I. ve II. Öğretim lisansüstü programları başvurularının son
@@ -2342,7 +2342,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/i-ve-ii-ogret
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13314@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:Lisans programlarına yurt dışından öğrenci kabulü başvuru d
@@ -2358,7 +2358,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/lisans-progra
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13328@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:I. ve II. Öğretim lisansüstü başvurularının programlara gön
@@ -2374,7 +2374,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/i-ve-ii-ogret
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13356@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 SUMMARY:Lisans programlarına yurt dışından öğrenci kabul kararların
@@ -2390,7 +2390,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/lisans-progra
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13312@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:YADYOK İngilizce Yeterlik Sınavı (BUEPT) sonuçlarının Öğren
@@ -2406,7 +2406,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-ingili
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13338@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Kayıt ödeme sisteminin kapanışı (16:00)
@@ -2421,7 +2421,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kayit-odeme-s
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13340@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Ders onayı (consent) sisteminin öğrenciye kapanışı (20:00)
@@ -2436,7 +2436,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13358@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:2028 Bahar yarıyılında görevlendirilecek yabancı uyruklu öğr
@@ -2452,7 +2452,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/2028-bahar-ya
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13322@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:Lisans programlarına yurt dışından öğrenci kabul kararları i
@@ -2468,7 +2468,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/lisans-progra
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13362@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Lisans programlarına yurt dışından öğrenci kabul kararları i
@@ -2484,7 +2484,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/lisans-progra
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13382@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 SUMMARY:2028 Bahar yarıyılı için istenen ders programı değişiklikler
@@ -2502,7 +2502,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/2028-bahar-ya
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13384@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 SUMMARY:Uluslararası Misafir öğrenci ve Uluslararası Değişim öğrenc
@@ -2520,7 +2520,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/uluslararasi-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13368@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
 SUMMARY:Kayıt ödeme sisteminin kapanışı (16:00)
@@ -2535,7 +2535,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kayit-odeme-s
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13370@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
 SUMMARY:Ders onayı (consent) sisteminin öğrenciye kapanışı (20:00)
@@ -2550,7 +2550,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/ders-onayi-co
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13388@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
 SUMMARY:Lisans programlarına yurt dışından öğrenci kabul kararların
@@ -2566,7 +2566,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/lisans-progra
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13386@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
 SUMMARY:Enstitü Yönetim Kurullarının lisansüstü programların 2027 G
@@ -2584,7 +2584,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/enstitu-yonet
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13392@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:Demokrasi ve Özgürlük Günü (Tatil)
@@ -2599,7 +2599,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/demokrasi-ve-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13394@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
 SUMMARY:Kurum içi ve dışı yatay geçiş başvuru dosyalarının program
@@ -2615,7 +2615,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kurum-ici-ve-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13416@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270805
 SUMMARY:Kurum içi ve dışı yatay geçiş kabul kararlarının Fakülte 
@@ -2632,7 +2632,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/kurum-ici-ve-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13418@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270806
 DTEND;VALUE=DATE:20270807
 SUMMARY:YADYOK Yaz Okulu Program II ve III derslerinin sonu
@@ -2647,7 +2647,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-yaz-ok
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13425@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270812
 SUMMARY:Asıl listeden kurum içi yatay geçiş kabulü alan öğrencilerin
@@ -2664,7 +2664,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/asil-listeden
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13435@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 SUMMARY:Yedek listeden kurum içi yatay geçiş kabulü alan öğrencilerin
@@ -2681,7 +2681,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yedek-listede
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13437@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 SUMMARY:Yedek listeden kurum dışı yatay geçiş ile kabul edilen öğren
@@ -2697,7 +2697,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yedek-listede
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13441@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 SUMMARY:YADYOK Program I Yaz Okulu derslerinin sonu
@@ -2712,7 +2712,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yadyok-progra
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13453@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
 SUMMARY:Merkezi yatay geçiş puanıyla başvuru yapanları değerlendirmek
@@ -2728,7 +2728,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/merkezi-yatay
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13455@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:Merkezi yatay geçiş kabul kararları için ÜYK toplanması için
@@ -2744,7 +2744,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/merkezi-yatay
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13459@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
 SUMMARY:2027/2028 I. yarıyılında açılan derslerin gün ve saat değiş
@@ -2761,7 +2761,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/20272028-i-ya
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13461@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
 SUMMARY:Merkezi puanla yatay geçiş kabullerinin ilanı
@@ -2776,7 +2776,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/merkezi-puanl
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13463@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270830
 DTEND;VALUE=DATE:20270831
 SUMMARY:Zafer Bayramı (Tatil)
@@ -2791,7 +2791,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/zafer-bayrami
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13467@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
 SUMMARY:Merkezi puanla yatay geçiş kapsamında kabul edilen öğrencileri
@@ -2807,7 +2807,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/merkezi-puanl
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13471@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270908
 SUMMARY:Asıl listeden Lisans programlarına yurt dışından öğrenci kab
@@ -2823,7 +2823,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/asil-listeden
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-14217@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270908
 SUMMARY:Fakültelerin ÇAP ve yan dal kabul kararlarını çevrim içi baş
@@ -2839,7 +2839,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/fakultelerin-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13475@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270910
 SUMMARY:Yedek listeden Lisans programlarına yurt dışından öğrenci kab
@@ -2855,7 +2855,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yedek-listede
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-14219@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270909
 SUMMARY:Asıl listeden ÇAP ve yan dal kabulü alan öğrencilerin ilgili p
@@ -2871,7 +2871,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/asil-listeden
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-14222@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 SUMMARY:Yedek listeden ÇAP ve yan dal kabulü alan öğrencilerin ilgili p
@@ -2887,7 +2887,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/tr/events/akademik/yedek-listede
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13477@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 SUMMARY:Yaz Dönemi sonunda sonlanan II. Öğretim Yüksek Lisans Programla

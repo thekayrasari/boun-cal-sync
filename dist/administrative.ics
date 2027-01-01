@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:boun-academic-11923@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:New Year (Holiday)
@@ -25,7 +25,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/new-year-holi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11925@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260102
 DTEND;VALUE=DATE:20260103
 SUMMARY:Deadline for sending the list of instructors with foreign nationali
@@ -41,7 +41,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11930@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260109
 DTEND;VALUE=DATE:20260122
 SUMMARY:Application period to double-major programs and minor programs
@@ -56,7 +56,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/application-p
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11932@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260112
 DTEND;VALUE=DATE:20260113
 SUMMARY:Meeting of Excuse Commission (13:30)
@@ -71,7 +71,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/meeting-of-ex
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11935@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260114
 DTEND;VALUE=DATE:20260115
 SUMMARY:Deadline for Graduate Programs to send admission decisions to Insti
@@ -87,7 +87,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11936@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260114
 DTEND;VALUE=DATE:20260115
 SUMMARY:Deadline for sending date changes of courses to the Registrar in th
@@ -103,7 +103,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11939@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260116
 DTEND;VALUE=DATE:20260117
 SUMMARY:Deadline for sending the list of instructors with foreign nationali
@@ -119,7 +119,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11942@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260119
 DTEND;VALUE=DATE:20260123
 SUMMARY:Applications period for internal transfer
@@ -134,7 +134,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/applications-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11945@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260122
 DTEND;VALUE=DATE:20260123
 SUMMARY:Deadline for sending the minimum application criteria for graduate 
@@ -150,7 +150,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11946@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260122
 DTEND;VALUE=DATE:20260123
 SUMMARY:Deadline for sending the admission quota and departmental exam date
@@ -166,7 +166,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11947@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260122
 DTEND;VALUE=DATE:20260123
 SUMMARY:Deadline to apply to double-major programs and minor programs
@@ -181,7 +181,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-to-a
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11949@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260128
 DTEND;VALUE=DATE:20260129
 SUMMARY:Deadline for Faculties to send admission decisions on internal tran
@@ -199,7 +199,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11950@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260129
 DTEND;VALUE=DATE:20260131
 SUMMARY:Registration for international guest and exchange students
@@ -214,7 +214,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/registration-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11951@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260129
 DTEND;VALUE=DATE:20260130
 SUMMARY:Application date for students who have been accepted for internal t
@@ -230,7 +230,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/application-d
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11952@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260129
 DTEND;VALUE=DATE:20260130
 SUMMARY:Registration of newly admitted graduate students on primary list
@@ -245,7 +245,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/registration-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11953@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260129
 DTEND;VALUE=DATE:20260130
 SUMMARY:Deadline for special students (enrolled in domestic universities) a
@@ -261,7 +261,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11954@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260129
 DTEND;VALUE=DATE:20260130
 SUMMARY:Application date for students admitted off the main list to major a
@@ -277,7 +277,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/application-d
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11955@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260130
 DTEND;VALUE=DATE:20260131
 SUMMARY:Registration for new graduate students admitted off the wait-list
@@ -292,7 +292,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/registration-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11956@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260130
 DTEND;VALUE=DATE:20260131
 SUMMARY:Application date for students admitted off the wait-list to major a
@@ -308,7 +308,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/application-d
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11958@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260202
 DTEND;VALUE=DATE:20260203
 SUMMARY:Deadline for entry of class quotas by academic units (17:00)
@@ -323,7 +323,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11976@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:Deadline for Faculties/Schools/Institutes to send proposals for cur
@@ -341,7 +341,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11977@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260319
 DTEND;VALUE=DATE:20260320
 SUMMARY:Religious Holiday (after 1 p.m.)
@@ -356,7 +356,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/religious-hol
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11978@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260323
 SUMMARY:Religious Holiday
@@ -371,7 +371,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/religious-hol
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11979@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260326
 DTEND;VALUE=DATE:20260327
 SUMMARY:Deadline for sending the 2026 Fall term schedule for mass courses t
@@ -387,7 +387,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11983@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20260414
 SUMMARY:Deadline for Executive Graduate Programs to send Summer term course
@@ -403,7 +403,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11985@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20260414
 SUMMARY:Announcement of the courses to be opened by the Summer Term Office
@@ -418,7 +418,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/announcement-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11989@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:Deadline for Faculties/Schools/Institutes to apply to University Ex
@@ -434,7 +434,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11992@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20260424
 SUMMARY:National Sovereignty and Children's Day (Holiday)
@@ -449,7 +449,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/national-sove
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11994@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Labor Day (Holiday)
@@ -464,7 +464,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/labor-day-hol
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11995@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
 SUMMARY:Deadline for Faculties/Schools/Institutes to send 2026 Fall term co
@@ -480,7 +480,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11998@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:Deadline for leave of absence requests
@@ -495,7 +495,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11999@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:Deadline for sending the Registrar the minimum admission criteria (
@@ -513,7 +513,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12008@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260519
 DTEND;VALUE=DATE:20260520
 SUMMARY:Commemoration of Atatürk\, Youth and Sports Day (Holiday)
@@ -528,7 +528,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/commemoration
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12011@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:Deadline for international exchange and visitor students applicatio
@@ -544,7 +544,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12012@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
 SUMMARY:Religious Holiday (After 13:00)
@@ -559,7 +559,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/religious-hol
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12013@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260531
 SUMMARY:Religious Holiday
@@ -574,7 +574,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/religious-hol
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12017@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260610
 DTEND;VALUE=DATE:20260611
 SUMMARY:Meeting of Excuse Commission (13:30)
@@ -589,7 +589,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/meeting-of-ex
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12019@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260611
 DTEND;VALUE=DATE:20260612
 SUMMARY:Deadline for sending English Proficiency Exam (BUEPT) results to th
@@ -605,7 +605,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12059@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:Deadline for sending applications to undergraduate programs from ab
@@ -621,7 +621,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12025@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260618
 DTEND;VALUE=DATE:20260619
 SUMMARY:The deadline for applications to the Executive and Other Graduate P
@@ -637,7 +637,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/the-deadline-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12031@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260627
 SUMMARY:Departmental exams for candidates applying to graduate programs
@@ -652,7 +652,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/departmental-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12033@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260714
 SUMMARY:Application period to double-major programs and minor programs
@@ -667,7 +667,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/application-p
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12036@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260623
 DTEND;VALUE=DATE:20260624
 SUMMARY:Deadline for sending the list of instructors with foreign nationali
@@ -683,7 +683,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12038@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260624
 DTEND;VALUE=DATE:20260625
 SUMMARY:Deadline for Executive Committees to make graduation decisions
@@ -698,7 +698,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12074@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:Deadline to send admission decisions to undergraduate programs from
@@ -714,7 +714,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-to-s
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12042@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260629
 DTEND;VALUE=DATE:20260704
 SUMMARY:Commencement Ceremony
@@ -729,7 +729,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/commencement-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12075@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260630
 DTEND;VALUE=DATE:20260701
 SUMMARY:Deadline for Commission meeting admission decisions to undergraduat
@@ -745,7 +745,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12076@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Deadline for University Executive Board meeting admission decisions
@@ -761,7 +761,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12043@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:Deadline for Faculties/Schools/Institutes to send proposals for cur
@@ -779,7 +779,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12050@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:Deadline for Graduate Programs to send 2026 Fall admission decision
@@ -795,7 +795,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12053@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260708
 DTEND;VALUE=DATE:20260709
 SUMMARY:Deadline for international visitor students and exchange students a
@@ -811,7 +811,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12054@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260709
 DTEND;VALUE=DATE:20260710
 SUMMARY:Deadline for Institute Executive Committees to send admission decis
@@ -827,7 +827,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12081@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260710
 DTEND;VALUE=DATE:20260711
 SUMMARY:Announcement of the International Undergraduate Admission Results f
@@ -843,7 +843,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/announcement-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12055@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260714
 DTEND;VALUE=DATE:20260715
 SUMMARY:Deadline to apply to double-major programs and minor programs
@@ -858,7 +858,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-to-a
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13956@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
 SUMMARY:Submission of the international undergraduate admission application
@@ -874,7 +874,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/submission-of
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12057@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
 SUMMARY:Deadline for sending applications for internal and external transfe
@@ -890,7 +890,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12062@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260730
 DTEND;VALUE=DATE:20260731
 SUMMARY:Deadline for Faculties to send admission decisions on internal tran
@@ -907,7 +907,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13957@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:Deadline for Faculties to submit the international undergraduate ad
@@ -923,7 +923,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13958@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260804
 DTEND;VALUE=DATE:20260807
 SUMMARY:Registration of students admitted through the first application per
@@ -940,7 +940,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/registration-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12067@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
 SUMMARY:Application date for students who have been accepted as internal tr
@@ -957,7 +957,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/application-d
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12068@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
 SUMMARY:Registration day for students accepted from the main list through e
@@ -973,7 +973,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/registration-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12069@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
 SUMMARY:Application date for students admitted off the main list to major a
@@ -989,7 +989,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/application-d
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12070@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:Application date for students who have been accepted as internal tr
@@ -1006,7 +1006,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/application-d
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12071@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:Registration day for students accepted from the wait list through e
@@ -1022,7 +1022,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/registration-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12072@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:Application date for students admitted off the wait-list to major a
@@ -1038,7 +1038,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/application-d
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13959@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:Deadline for the Admissions Commission to convene to review the int
@@ -1055,7 +1055,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13960@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260812
 DTEND;VALUE=DATE:20260813
 SUMMARY:Deadline for the University Executive Board (ÜYK) to convene to ap
@@ -1072,7 +1072,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13961@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:Announcement of the international undergraduate admission results f
@@ -1088,7 +1088,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/announcement-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12084@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260820
 DTEND;VALUE=DATE:20260822
 SUMMARY:Online Registration for international visitor students and exchange
@@ -1104,7 +1104,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/online-regist
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12086@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:Deadline for the meeting of the Commission to evaluate the applican
@@ -1120,7 +1120,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12087@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:Deadline for sending the English Proficiency Exam (BUEPT) results t
@@ -1136,7 +1136,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12088@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:Deadline for the University Executive Board meeting for central tra
@@ -1152,7 +1152,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12089@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260827
 DTEND;VALUE=DATE:20260828
 SUMMARY:Deadline for sending date changes of courses to the Registrar in th
@@ -1168,7 +1168,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12090@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Victory Day (Holiday)
@@ -1183,7 +1183,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/victory-day-h
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12091@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Announcement of transfer acceptances with central points
@@ -1198,7 +1198,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/announcement-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12092@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260904
 SUMMARY:Registration of newly admitted graduate students on primary list
@@ -1213,7 +1213,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/registration-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12093@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:Registration of transfer students accepted with central points
@@ -1228,7 +1228,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/registration-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13962@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260909
 SUMMARY:Registration of students admitted from the main list through the se
@@ -1244,7 +1244,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/registration-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12094@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Registration of newly admitted graduate students on waiting list
@@ -1259,7 +1259,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/registration-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12096@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Deadline for guest students (enrolled in domestic universities) app
@@ -1275,7 +1275,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13963@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260911
 SUMMARY:Registration of students admitted from the waiting list through the
@@ -1291,7 +1291,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/registration-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13002@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:Deadline for sending English Proficiency Exam (BUEPT) results to th
@@ -1307,7 +1307,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13006@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:Deadline for entry of class quotas by academic units (17:00)
@@ -1322,7 +1322,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13008@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260918
 SUMMARY:Online Registration Period
@@ -1337,7 +1337,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/online-regist
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13012@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:Student consultations with academic advisors
@@ -1352,7 +1352,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/student-consu
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13020@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Registration system closes to advisors (23:59)
@@ -1367,7 +1367,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/registration-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12098@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Commencement Ceremony for Second Education Masters Programs (End of
@@ -1383,7 +1383,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/commencement-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13038@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260928
 DTEND;VALUE=DATE:20260929
 SUMMARY:Student consultations with academic advisors
@@ -1398,7 +1398,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/student-consu
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13040@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Online payment system closes (17:00)
@@ -1413,7 +1413,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/online-paymen
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13042@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Online Consent Requests Close for Students (Add/Drop Period) (14:00
@@ -1429,7 +1429,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/online-consen
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13044@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Online Consent Approval Close for Instructors (Add/Drop Period) (21
@@ -1445,7 +1445,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/online-consen
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13050@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:Deadline for sending the spring term schedule for mass courses to t
@@ -1461,7 +1461,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12099@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:Deadline for international exchange and visitor students applicatio
@@ -1477,7 +1477,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13056@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20251017
 SUMMARY:Deadline for sending the admission quota and departmental exam date
@@ -1493,7 +1493,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13062@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:Deadline for sending the minimum application criteria and quota for
@@ -1510,7 +1510,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13052@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Republic Day after 1 p.m. (Holiday)
@@ -1525,7 +1525,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/republic-day-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13054@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20251030
 SUMMARY:Republic Day (Holiday)
@@ -1540,7 +1540,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/republic-day-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13064@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:Deadline for Faculties/Schools/Institutes to send Spring term all c
@@ -1556,7 +1556,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13076@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261114
 SUMMARY:Course withdrawal period
@@ -1571,7 +1571,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/course-withdr
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13060@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Atatürk Memorial Day
@@ -1586,7 +1586,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/ataturk-memor
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13080@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:Student consultations with academic advisors
@@ -1601,7 +1601,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/student-consu
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13084@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Deadline for applying to the University Executive Committee for cha
@@ -1617,7 +1617,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13087@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Deadline for Institute Directorates to notify the Institute Student
@@ -1634,7 +1634,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13091@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Deadline for notifying the Registrar and the Office of the General 
@@ -1651,7 +1651,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13098@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Deadline for leave of absence requests
@@ -1666,7 +1666,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13100@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline for sending the Summer Term course schedule to the Registr
@@ -1682,7 +1682,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13156@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline for sending date changes of courses to the Registrar in th
@@ -1698,7 +1698,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13128@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Meeting of Excuse Commission (13:30)
@@ -1713,7 +1713,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/meeting-of-ex
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13136@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Deadline for Graduate Programs to send admission decisions to Insti
@@ -1729,7 +1729,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13150@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261231
 SUMMARY:Applications period for internal transfer
@@ -1744,7 +1744,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/applications-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13163@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline for sending English Proficiency Exam (BUEPT) results to th
@@ -1760,7 +1760,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13120@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:New Year (Holiday)
@@ -1775,7 +1775,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/new-year-holi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13122@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline for sending the list of instructors with foreign nationali
@@ -1791,7 +1791,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13168@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:The deadline for faculties to announce internal transfer admission 
@@ -1807,7 +1807,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/the-deadline-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-14210@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline for Faculties to send admission acceptance decisions on do
@@ -1824,7 +1824,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-17018@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Opening of the online registration system for students accepted for
@@ -1840,7 +1840,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/opening-of-th
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13178@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Online registration date for students admitted off the main list to
@@ -1856,7 +1856,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/online-regist
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13184@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Online registration date for students admitted off the wait-list to
@@ -1872,7 +1872,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/online-regist
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13174@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Closing of the online registration system for students accepted for
@@ -1888,7 +1888,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/closing-of-th
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-17021@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Opening of the online registration system for students accepted for
@@ -1904,7 +1904,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/opening-of-th
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13186@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline for entry of class quotas by academic units (17:00)
@@ -1919,7 +1919,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-14212@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Closing of the online registration system for students accepted for
@@ -1935,7 +1935,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/closing-of-th
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13190@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270116
 SUMMARY:Online Registration Period
@@ -1950,7 +1950,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/online-regist
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13196@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Student consultations with academic advisors
@@ -1965,7 +1965,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/student-consu
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13142@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline for sending the list of instructors with foreign nationali
@@ -1981,7 +1981,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13212@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Online Consent Requests Close for Students (14:00)
@@ -1996,7 +1996,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/online-consen
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13204@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Registration system closes to advisors (23:59)
@@ -2011,7 +2011,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/registration-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13158@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Deadline for sending the minimum application criteria for graduate 
@@ -2027,7 +2027,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13160@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Deadline for sending the admission quota and departmental exam date
@@ -2043,7 +2043,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13214@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Online Consent Approval Close for Instructors Add/Drop (21:00)
@@ -2058,7 +2058,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/online-consen
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-14214@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Online Consent Requests Close for Students Add/Drop (14:00)
@@ -2073,7 +2073,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/online-consen
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13236@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Announcement of the courses to be opened by the Summer Term Office
@@ -2088,7 +2088,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/announcement-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13222@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Deadline for Faculties/Schools/Institutes to send proposals for cur
@@ -2106,7 +2106,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13230@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270327
 SUMMARY:Course withdrawal period
@@ -2121,7 +2121,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/course-withdr
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13240@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Student consultations with academic advisors
@@ -2136,7 +2136,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/student-consu
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13224@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Deadline for sending the 2027 Fall term schedule for mass courses t
@@ -2152,7 +2152,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13248@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Deadline for Faculties/Schools/Institutes to apply to University Ex
@@ -2168,7 +2168,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13251@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Deadline for Institute Directorates to notify the Institute Student
@@ -2185,7 +2185,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13271@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Online Consent Requests Close for Students (Pre-registration for su
@@ -2201,7 +2201,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/online-consen
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13273@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Online Consent Approval Close for Instructors (Pre-registration for
@@ -2217,7 +2217,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/online-consen
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13234@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:Deadline for Executive Graduate Programs to send Summer term course
@@ -2233,7 +2233,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13253@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:National Sovereignty and Children's Day (Holiday)
@@ -2248,7 +2248,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/national-sove
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13257@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Labor Day (Holiday)
@@ -2263,7 +2263,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/labor-day-hol
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13259@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:Deadline for Faculties/Schools/Institutes to send 2027 Fall term co
@@ -2279,7 +2279,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13304@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Meeting of Excuse Commission (14:00)
@@ -2294,7 +2294,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/meeting-of-ex
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13267@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:Deadline for sending the Registrar the minimum admission criteria (
@@ -2312,7 +2312,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13355@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:Deadline for Executive Committees to make graduation decisions
@@ -2327,7 +2327,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13282@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Religious Holiday (After 13:00)
@@ -2342,7 +2342,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/religious-hol
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13284@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270520
 SUMMARY:Religious Holiday
@@ -2357,7 +2357,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/religious-hol
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13286@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:Commemoration of Atatürk\, Youth and Sports Day (Holiday)
@@ -2372,7 +2372,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/commemoration
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13300@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Deadline for international exchange and visitor students applicatio
@@ -2388,7 +2388,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13306@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:Deadline applications for graduate programs for 2027 Fall term
@@ -2403,7 +2403,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-appl
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13315@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:Deadline for sending applications to undergraduate programs from ab
@@ -2419,7 +2419,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13333@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:Deadline for Graduate Programs to send 2026 Fall admission decision
@@ -2435,7 +2435,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13357@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 SUMMARY:Deadline to send admission decisions to undergraduate programs from
@@ -2451,7 +2451,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-to-s
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13313@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:Deadline for sending English Proficiency Exam (BUEPT) results to th
@@ -2467,7 +2467,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13339@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Online payment system closes (16:00)
@@ -2482,7 +2482,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/online-paymen
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13341@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Online Consent Requests Close for Students (20:00)
@@ -2497,7 +2497,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/online-consen
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13359@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:Deadline for sending the list of instructors with foreign nationali
@@ -2513,7 +2513,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13323@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:Deadline for Commission meeting admission decisions to undergraduat
@@ -2529,7 +2529,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13363@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Deadline for University Executive Board meeting admission decisions
@@ -2545,7 +2545,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13383@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 SUMMARY:Deadline for Faculties/Schools/Institutes to send proposals for cur
@@ -2563,7 +2563,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13385@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 SUMMARY:Deadline for international visitor students and exchange students a
@@ -2579,7 +2579,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13369@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
 SUMMARY:Online payment system closes (16:00)
@@ -2594,7 +2594,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/online-paymen
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13371@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
 SUMMARY:Online Consent Requests Close for Students (Add/Drop Period) (20:00
@@ -2610,7 +2610,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/online-consen
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13389@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
 SUMMARY:Announcement to send admission decisions to undergraduate programs 
@@ -2626,7 +2626,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/announcement-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13387@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
 SUMMARY:Deadline for Institute Executive Committees to send admission decis
@@ -2642,7 +2642,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13393@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:Democracy and Freedom Day (Holiday)
@@ -2657,7 +2657,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/democracy-and
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13395@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
 SUMMARY:Deadline for sending applications for internal and external transfe
@@ -2673,7 +2673,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13417@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270805
 SUMMARY:Deadline for notification of acceptance decisions for internal and 
@@ -2690,7 +2690,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13419@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270806
 DTEND;VALUE=DATE:20270807
 SUMMARY:SFL Summer Term Program I-II classes end
@@ -2705,7 +2705,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-summer-te
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13426@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270812
 SUMMARY:Application date for students who have been accepted as internal tr
@@ -2722,7 +2722,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/application-d
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13436@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 SUMMARY:Application date for students who have been accepted as internal tr
@@ -2739,7 +2739,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/application-d
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13438@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 SUMMARY:Registration day for students accepted from the wait list through e
@@ -2755,7 +2755,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/registration-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13440@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 SUMMARY:Application date for students admitted off the wait-list to major a
@@ -2771,7 +2771,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/application-d
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13442@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 SUMMARY:SFL Summer Term Program I classes end
@@ -2786,7 +2786,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-summer-te
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13454@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270821
 SUMMARY:Deadline for the meeting of the Commission to evaluate the applican
@@ -2802,7 +2802,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13456@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:Deadline for the University Executive Board meeting for central tra
@@ -2818,7 +2818,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13460@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
 SUMMARY:Deadline for sending date changes of courses to the Registrar in th
@@ -2834,7 +2834,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13462@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
 SUMMARY:Announcement of transfer acceptances with central points
@@ -2849,7 +2849,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/announcement-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13464@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270830
 DTEND;VALUE=DATE:20270831
 SUMMARY:Victory Day (Holiday)
@@ -2864,7 +2864,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/victory-day-h
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13468@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
 SUMMARY:Registration of transfer students accepted with central points
@@ -2879,7 +2879,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/registration-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13472@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270908
 SUMMARY:Registration of students who are placed in undergraduate programs w
@@ -2895,7 +2895,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/registration-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-14218@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270908
 SUMMARY:Deadline for Faculties to send admission acceptance decisions on do
@@ -2912,7 +2912,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13476@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270910
 SUMMARY:Registration of students who are placed in undergraduate programs o
@@ -2928,7 +2928,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/registration-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-14220@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270909
 SUMMARY:Online registration date for students admitted off the main list to
@@ -2944,7 +2944,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/online-regist
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-14221@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 SUMMARY:Online registration date for students admitted off the wait-list to
@@ -2960,7 +2960,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/online-regist
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13481@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 SUMMARY:Commencement Ceremony for Second Education Masters Programs (End of

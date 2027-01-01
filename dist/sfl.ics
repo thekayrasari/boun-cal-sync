@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:boun-academic-11918@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20251222
 DTEND;VALUE=DATE:20260109
 SUMMARY:SFL Course Evaluations Period
@@ -27,7 +27,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-course-ev
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11928@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260109
 DTEND;VALUE=DATE:20260110
 SUMMARY:SFL Program II\,III and IV classes end
@@ -42,7 +42,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-program-i
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11929@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260109
 DTEND;VALUE=DATE:20260110
 SUMMARY:SFL Course Evaluations Period End (23:59)
@@ -57,7 +57,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-course-ev
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11933@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260113
 DTEND;VALUE=DATE:20260114
 SUMMARY:English Proficiency Exam (BUEPT)
@@ -72,7 +72,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/english-profi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11937@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260115
 DTEND;VALUE=DATE:20260116
 SUMMARY:SFL Announcement of Placement Exam (DBS) results
@@ -87,7 +87,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-announcem
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11938@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260116
 DTEND;VALUE=DATE:20260117
 SUMMARY:SFL Program I classes end
@@ -102,7 +102,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-program-i
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11948@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260122
 DTEND;VALUE=DATE:20260123
 SUMMARY:Deadline for sending English Proficiency Exam (BUEPT) results to th
@@ -118,7 +118,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/deadline-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11968@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260209
 DTEND;VALUE=DATE:20260210
 SUMMARY:Classes begin (Including SFL classes)
@@ -133,7 +133,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/classes-begin
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11991@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260420
 DTEND;VALUE=DATE:20260425
 SUMMARY:Spring Break
@@ -148,7 +148,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/spring-break/
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-11993@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260515
 SUMMARY:Course evaluations period( Included SFL classes)
@@ -163,7 +163,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/course-evalua
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12005@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:Last Day of Course evaluations period (23:59) (Included SFL classes
@@ -179,7 +179,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/last-day-of-c
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12010@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:SFL Classes End
@@ -194,7 +194,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-classes-e
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12015@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260602
 DTEND;VALUE=DATE:20260603
 SUMMARY:English Proficiency Exam (BUEPT)
@@ -209,7 +209,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/english-profi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12039@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260625
 DTEND;VALUE=DATE:20260626
 SUMMARY:English Language Placement Exam (DBS) (Candidates applying for the 
@@ -225,7 +225,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/english-langu
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12034@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260629
 DTEND;VALUE=DATE:20260630
 SUMMARY:SFL Summer Term Lesson Begin (All Programs)
@@ -240,7 +240,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-summer-te
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12040@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260629
 DTEND;VALUE=DATE:20260630
 SUMMARY:SFL Announcement of Placement Exam (DBS) results
@@ -255,7 +255,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-announcem
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12065@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260813
 SUMMARY:Course Evaluations Period Summer Term (Included SFL)
@@ -270,7 +270,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/course-evalua
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12073@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:SFL Summer Term Program I-II classes end
@@ -285,7 +285,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-summer-te
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12078@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260812
 DTEND;VALUE=DATE:20260813
 SUMMARY:Last Day of Course evaluations period (23:59) (Included SFL classes
@@ -301,7 +301,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/last-day-of-c
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12082@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:SFL Summer Term Program I classes end
@@ -316,7 +316,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-summer-te
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-12083@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260818
 DTEND;VALUE=DATE:20260819
 SUMMARY:English Proficiency Exam (BUEPT) (SFL Summer)
@@ -331,7 +331,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/english-profi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13000@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:English Proficiency Exam (BUEPT)
@@ -346,7 +346,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/english-profi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13026@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260921
 DTEND;VALUE=DATE:20260922
 SUMMARY:English Language Placement Exam (DBS) (10:00)
@@ -361,7 +361,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/english-langu
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13030@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:SFL Announcement of Placement Exam (DBS) results
@@ -376,7 +376,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-announcem
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13032@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260924
 SUMMARY:Begining of the SFL Classes
@@ -391,7 +391,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/begining-of-t
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13106@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261226
 SUMMARY:SFL Course Evaluations Period
@@ -406,7 +406,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-course-ev
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13124@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:SFL Program II\,III and IV classes end
@@ -421,7 +421,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-program-i
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13138@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:English Language Placement Exam (DBS) (Candidates applying for the 
@@ -437,7 +437,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/english-langu
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13132@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:English Proficiency Exam (BUEPT)
@@ -452,7 +452,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/english-profi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13140@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:SFL Announcement of Placement Exam (DBS) results
@@ -467,7 +467,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-announcem
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13126@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:SFL Course Evaluations Period End (23:59)
@@ -482,7 +482,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-course-ev
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13144@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:SFL Program I classes end
@@ -497,7 +497,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-program-i
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13261@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270508
 SUMMARY:SFL Course Evaluations Period
@@ -512,7 +512,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-course-ev
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13294@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:SFL Classes End (for all programs)
@@ -527,7 +527,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-classes-e
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13296@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:SFL Course Evaluations Period End (23:59)
@@ -542,7 +542,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-course-ev
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13298@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:English Proficiency Exam (BUEPT)
@@ -557,7 +557,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/english-profi
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13317@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:English Language Placement Exam (DBS) (Candidates applying for the 
@@ -573,7 +573,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/english-langu
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13319@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:SFL Summer Term Lesson Begin (All Programs)
@@ -588,7 +588,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-summer-te
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13365@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:SFL Announcement of Placement Exam (DBS) results
@@ -603,7 +603,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-announcem
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13403@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270814
 SUMMARY:SFL Course Evaluations Period
@@ -618,7 +618,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-course-ev
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13444@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 SUMMARY:SFL Course Evaluations Period End
@@ -633,7 +633,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-course-ev
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13448@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:SFL Summer English Proficiency Exam (BUEPT)
@@ -648,7 +648,7 @@ URL:https://akademiktakvim.bogazici.edu.tr/en/events/akademik/sfl-summer-en
 END:VEVENT
 BEGIN:VEVENT
 UID:boun-academic-13458@bogazici.edu.tr
-DTSTAMP:20270101T115858Z
+DTSTAMP:20270101T215322Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:Deadline for sending the English Proficiency Exam (BUEPT) results t
